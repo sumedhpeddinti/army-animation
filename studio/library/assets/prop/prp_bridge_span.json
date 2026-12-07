@@ -1,0 +1,18 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "prp_bridge_span",
+  "assetType": "prop",
+  "displayName": "Bridge span (truss / Bailey span)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": ["bridge", "bailey", "truss", "engineering", "2d"],
+  "renderer": { "type": "proc-prop", "params": { "type": "bridge_span" } },
+  "accuracy": { "confidence": "illustrative", "notes": "Generic steel lattice truss bridge span on stone piers.", "reconstructionLabelRequired": false }
+}

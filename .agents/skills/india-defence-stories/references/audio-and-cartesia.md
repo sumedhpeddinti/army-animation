@@ -26,7 +26,8 @@
 ## Pipeline
 ```
 ids review <ep> --reviewer "<name>"   # safety review must be current before paying for TTS
-ids tts <ep>                          # per-line synthesis, cached by (text, voice, model, language, speed, …)
+ids tts <ep>                          # ONE request for the whole script (single take, one audio file), then word
+                                      # timestamps are mapped back onto the script lines; cached on the full transcript
 ids timing <ep>                       # exact line times from Cartesia word timestamps → script + captions.srt
 ids mix <ep>                          # gain to -14 LUFS + limiter (true peak ≤ -1.5 dBTP); licensed music ducked under voice
 ```

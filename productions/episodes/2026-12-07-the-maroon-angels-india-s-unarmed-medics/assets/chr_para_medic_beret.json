@@ -1,0 +1,49 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "chr_para_medic_beret",
+  "assetType": "character",
+  "displayName": "1950s Unarmed Paratrooper-Medic (maroon beret)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "India Defence Stories studio (procedural toon-card variant)"
+  },
+  "tags": ["army", "medical", "paratrooper", "maroon beret", "unarmed", "1950s"],
+  "realness": "generic",
+  "era": "1950-1954",
+  "service": "army",
+  "role": "Unarmed airborne medic in maroon beret",
+  "ageRange": "22-40",
+  "renderer": {
+    "type": "toon-card",
+    "params": {
+      "outfit": {
+        "boots": "#241726",
+        "rifle": false,
+        "jacket": "#5b6a43",
+        "pants": "#4d5a39",
+        "hat": "beret",
+        "hatColor": "#7a2430",
+        "badge": "#d8b24a",
+        "waistBelt": "#4a4a32",
+        "pockets": true,
+        "skin": "#c99067",
+        "moustache": "#2a201a"
+      },
+      "heightM": 1.75,
+      "expr": "neutral"
+    }
+  },
+  "allowedContexts": ["background", "group", "illustrative reconstruction"],
+  "disallowedContexts": ["as a likeness of a named real person", "armed combat"],
+  "accuracy": {
+    "confidence": "illustrative",
+    "notes": "Period-inspired olive-drab service dress without modern camouflage, carrying NO weapon (rifle: false) to reflect 60 Parachute Field Ambulance's unarmed medical role; maroon beret reflects unit hallmark documented in S03 and the 1952 Trondheim archival photograph. No real rank or unit insignia.",
+    "simplifiedDetails": ["unit insignia", "rank badges", "medical armband"],
+    "reconstructionLabelRequired": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "prp_oxygen_cylinder",
+  "assetType": "prop",
+  "displayName": "Medical oxygen cylinder on trolley",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": ["oxygen", "medical", "cylinder", "hospital", "2d"],
+  "renderer": { "type": "proc-prop", "params": { "type": "oxygen_cylinder" } },
+  "accuracy": { "confidence": "illustrative", "notes": "Generic medical oxygen cylinder with regulator gauge on wheeled trolley.", "reconstructionLabelRequired": false }
+}

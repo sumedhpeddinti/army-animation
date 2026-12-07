@@ -22,8 +22,9 @@ export type ShotPlan = {
   actors: ActorPlan[]; vehicles: VehiclePlan[]; props: PropPlan[]; crowd?: CrowdPlan | null;
   onScreenText: { text: string; kind: "place" | "date" | "title" | "label" } | null; reconstruction: boolean;
   /** how this shot is cut IN: dip (5-frame dip, default), cut (hard cut), doorway (a dark canvas wipe across the cut —
-   *  for walking into / out of a tent or through a door; it also covers the last frames of the previous shot) */
-  transition?: "dip" | "cut" | "doorway";
+   *  for walking into / out of a tent or through a door; it also covers the last frames of the previous shot),
+   *  whip_pan (6-frame horizontal motion-smear transition into this shot) */
+  transition?: "dip" | "cut" | "doorway" | "whip_pan";
 };
 export type CaptionPlan = { from: number; to: number; text: string };
 export type RevealPlan = {
@@ -32,7 +33,7 @@ export type RevealPlan = {
   backdrop: EnvParams | null; timeOfDay: ShotPlan["timeOfDay"];
 };
 export type Plan = {
-  planVersion: 1; episodeId: string; title: string; channelName: string; fps: number; width: number; height: number; durationInFrames: number;
+  planVersion: 1; renderer: "3d" | "2d"; episodeId: string; title: string; channelName: string; fps: number; width: number; height: number; durationInFrames: number;
   profile: Profile; audio: string | null; captions: CaptionPlan[]; showCaptions: boolean; shots: ShotPlan[]; reveal: RevealPlan;
   slate: { from: number; to: number; lines: string[] };
   banners: string[];
@@ -40,7 +41,7 @@ export type Plan = {
 
 /** a tiny valid plan so the Studio opens without inputProps (8 s, one shot) */
 export const EMPTY_PLAN: Plan = {
-  planVersion: 1, episodeId: "studio-default", title: "Studio default", channelName: "India Defence Stories", fps: 30, width: 1080, height: 1920,
+  planVersion: 1, renderer: "3d", episodeId: "studio-default", title: "Studio default", channelName: "India Defence Stories", fps: 30, width: 1080, height: 1920,
   durationInFrames: 240, profile: { scale: 0.5, antialias: false, outline: true, particles: 0.5 }, audio: null, showCaptions: true,
   captions: [{ from: 10, to: 110, text: "Studio preview — no episode loaded" }],
   shots: [{

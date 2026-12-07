@@ -8,6 +8,23 @@
 - **Sourceable:** at least two credible sources for the central claims where reasonably available.
 - **Not chosen for sensationalism or casualty numbers.** Vary the subjects: Army, Navy, Air Force, Coast Guard, intelligence history, medical corps, engineers, rescue, peacekeeping, technology history, women in service, veterans.
 
+## 1b. The "one against odds" mould (primary story selection)
+
+Measured from a reference Short that did 3.5M views (157 s, XAnimating): the Gorkha khukri story of a night train, 40 dacoits, 2010. That video's *story* — not its look — is the target shape. Six ingredients, in this order:
+
+1. **One named individual at the centre.** Not an institution, not a campaign, not a career arc.
+2. **A sourced number that states the odds** ("one soldier, 40 dacoits", "one pilot against six aircraft"). The number must come from a source; never round it up for drama.
+3. **A moral stake, not just duty** — a civilian, a woman, a family, a wounded comrade. The reason he acts must be human and specific.
+4. **A showable turning point** — he stands up, draws the weapon, gives the order, refuses to leave. One moment, no tactics.
+5. **A short quotable line**, sourced, with `quoteSourceId`. Plain words beat speeches.
+6. **A verifiable outcome or honour** — medal, citation, official record. Never invented.
+
+Best source well: **gallantry citations themselves** (Param Vir Chakra, Maha Vir Chakra, Vir Chakra, Shaurya Chakra, Kirti Chakra and the pre-1947 equivalents). A citation is an official primary source already written in this shape: it names the act, the numbers and the outcome. Read the citation first, then corroborate with one PIB release or reputable newspaper.
+
+Shapes that fit: gallantry-citation actions, single-ship / single-aircraft actions, last stands, a lone medic or engineer, a rescue where one person went back in.
+
+Shapes that do **not** fit this mould — keep them for other formats, do not pitch them as the daily three: unit histories, peacekeeping deployments, institutional milestones, "first woman to..." career arcs, procurement or technology history, multi-service evacuations.
+
 ## 2. Presenting the three pitches to the user
 Rank by the composite of `rankScores` (source quality, narrative strength, audience interest, feasibility; 1-5 each). Show each pitch like this:
 

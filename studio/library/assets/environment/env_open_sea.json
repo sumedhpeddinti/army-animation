@@ -1,0 +1,35 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "env_open_sea",
+  "assetType": "environment",
+  "displayName": "Open sea (night moon path, procedural 2D)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": [
+    "sea",
+    "ocean",
+    "night",
+    "navy",
+    "moonlight",
+    "2d"
+  ],
+  "renderer": {
+    "type": "proc-environment",
+    "params": {
+      "kind": "open_sea",
+      "seed": 7
+    }
+  },
+  "accuracy": {
+    "confidence": "illustrative",
+    "notes": "Generic open sea with horizon, animated wave bands and moonlight reflection path; not a specific location.",
+    "reconstructionLabelRequired": true
+  }
+}

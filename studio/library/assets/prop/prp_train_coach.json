@@ -1,0 +1,18 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "prp_train_coach",
+  "assetType": "prop",
+  "displayName": "Vintage train coach",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": ["train", "railway", "coach", "carriage", "2d"],
+  "renderer": { "type": "proc-prop", "params": { "type": "train_coach" } },
+  "accuracy": { "confidence": "illustrative", "notes": "Generic mid-century railway carriage silhouette.", "reconstructionLabelRequired": false }
+}

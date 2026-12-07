@@ -1,0 +1,1700 @@
+{
+  "kind": "episode",
+  "schemaVersion": "1.0",
+  "episodeId": "2026-12-07-the-maroon-angels-india-s-unarmed-medics",
+  "title": "The Maroon Angels: India's Unarmed Medics in Korea",
+  "status": "delivered",
+  "language": "hinglish",
+  "focus": "group",
+  "approval": {
+    "batchId": "2026-12-07",
+    "pitchId": "P2026-12-07-3",
+    "approvedBy": "user",
+    "approvedAt": "2026-12-07T04:02:06.851Z",
+    "userSaid": "make 3"
+  },
+  "eventDate": {
+    "display": "November 1950 - February 1954",
+    "start": "1950-11",
+    "end": "1954-02",
+    "precision": "month"
+  },
+  "research": {
+    "locked": true,
+    "summary": "When the Korean War broke out in 1950, India declined a combat role and instead sent an unarmed airborne medical unit, the 60 Parachute Field Ambulance, under Lieutenant Colonel (Dr) A.G. Rangaraj. Landing at Pusan on 20 November 1950, the 346-strong initial contingent split between forward surgical support and local hospitals in Taegu/Daegu, also training Korean medical staff. During the December 1950 winter withdrawal, lacking transport for their medical stores, the medics formed a human bucket chain from the Han River to fill an abandoned steam locomotive's boiler and crossed south before the bridge was destroyed, earning the nickname 'Bucket Brigade'. In March 1951 a surgical team also parachuted during Operation Tomahawk to perform emergency operations in the field. Serving in Korea until February 1954, these unarmed medics treated roughly two lakh soldiers and civilians, earned the title 'Maroon Angels', and are honoured at the Indo-Korean Friendship Park in Delhi and the Indian War Memorial at Imjingak Park, Seoul.",
+    "sources": [
+      {
+        "sourceId": "S01",
+        "title": "Raksha Mantri and Minister of Patriots & Veterans Affairs, Republic of Korea inaugurate Indian War Memorial in Seoul",
+        "publisher": "Press Information Bureau, Government of India (Ministry of Defence)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2263556&reg=3&lang=1",
+        "publishedDate": "2026-05-21",
+        "accessedDate": "2026-12-07",
+        "sourceClass": "primary_official",
+        "fullyRead": true,
+        "excerpt": "Raksha Mantri Shri Rajnath Singh and Minister of Patriots & Veterans Affairs, Republic of Korea (RoK) Mr Kwon Oh-eul jointly inaugurated the Indian War Memorial at Imjingak Park, Seoul on May 21, 2026... The 60 Para Field Ambulance, commanded by Lt Col (Dr) AG Rangaraj, Maha Vir Chakra, earned widespread recognition for its exemplary medical service & dedication in treating thousands of wounded soldiers and civilians under extremely challenging conditions of crossfire. Their unmatched bravery and humanitarian approach earned them the title of ‘Maroon Angels’, given to them by the wounded soldiers and civilian population of RoK."
+      },
+      {
+        "sourceId": "S02",
+        "title": "Indo-Korean Friendship Park Inaugurated by Mr Suh Wook, Hon'ble Minister of National Defence, Republic of Korea",
+        "publisher": "Press Information Bureau, Government of India (Ministry of Defence)",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1707844&reg=48&lang=2",
+        "publishedDate": "2021-03-26",
+        "accessedDate": "2026-12-07",
+        "sourceClass": "primary_official",
+        "fullyRead": true,
+        "excerpt": "India’s First Indo-Korean Friendship Park was jointly inaugurated by Mr Suh Wook, Hon'ble Minister of National Defence, Republic of Korea and Shri Rajnath Singh, Hon’ble Raksha Mantri, at Delhi Cantonment on 26 Mar 2021... The five pillars raised in the backdrop of General Thimayya’s statue are embossed with details of operations carried out by 60 Parachute Field Ambulance during the Korean war where they had treated about 1,95,000 cases, and performed about 2,300 field surgeries."
+      },
+      {
+        "sourceId": "S03",
+        "title": "New war memorial in Korea with its link to India’s first overseas military mission",
+        "publisher": "The Tribune",
+        "author": "Vijay Mohan",
+        "url": "https://www.tribuneindia.com/news/india/new-war-memorial-in-korea-with-its-link-to-indias-first-overseas-military-mission/",
+        "publishedDate": "2026-05-23",
+        "accessedDate": "2026-12-07",
+        "sourceClass": "reputable_news",
+        "fullyRead": true,
+        "excerpt": "On November 20, 1950, the Indian Army's 60 Para Field Ambulance, an elite airborne medical unit, landed at Pusan in Korea... Under the command of Lieutenant Colonel AG Rangaraj, it comprised 17 officers and 329 other ranks, including women doctors and nursing officers... The troops formed a human chain with buckets to draw water from the nearby Han river to fill the locomotive's boilers... and crossed the bridge over the Han just a few hours before it was destroyed, earning the moniker ‘Bucket Brigade’... It came to be known as the ‘Maroon Angels’ after the distinctive maroon beret worn by paratroopers."
+      },
+      {
+        "sourceId": "S04",
+        "title": "The doctor-heroes of war",
+        "publisher": "The Hindu",
+        "author": "D.P. Ramachandran",
+        "url": "https://www.thehindu.com/opinion/open-page/the-doctor-heroes-of-war/article17529390.ece",
+        "publishedDate": "2017-03-19",
+        "accessedDate": "2026-12-07",
+        "sourceClass": "reputable_news",
+        "fullyRead": true,
+        "excerpt": "When the Korean War broke out in 1950, India dispatched a medical unit, the 60 Para Field Ambulance, comprising 346 men, including four combat surgeons, two anesthesiologists and a dentist, commanded by Lieutenant Colonel A.G. Rangaraj... Lacking transport, in a classic case of innovation they engineered an ancient locomotive to life and chugged across the last bridge south before it was blown up... By the time the war ended, the Indians had treated some 200,000 wounded, which involved 2,300 field surgeries. They also trained many Korean doctors and nurses. The 60 served in Korea for three and a half years, returning to India only in February 1954."
+      },
+      {
+        "sourceId": "S05",
+        "title": "Korea celebrates the Indian support in the Korean war",
+        "publisher": "The Indian Express",
+        "author": "Vandana Kalra",
+        "url": "https://indianexpress.com/article/lifestyle/art-and-culture/korea-celebrates-the-indian-support-in-the-korean-war-7398347/",
+        "publishedDate": "2021-07-10",
+        "accessedDate": "2026-12-07",
+        "sourceClass": "reputable_news",
+        "fullyRead": true,
+        "excerpt": "In July 2020, India’s first paratrooper Lt Col AG Rangaraj was celebrated across South Korea as the ‘Korean War Hero For the Month’... A release from the Korean Centre states, '...Commanded by Lieutenant Colonel AG Rangaraj, the 60 Para Field Ambulance provided assistance to an estimated 2.2 lakh wounded during the war, and performed 2,324 field surgeries... Among the 627 medical aid workers dispatched, a total of 10 members of the unit were injured and 2 lost their lives.'"
+      },
+      {
+        "sourceId": "S06",
+        "title": "Local Community First: India's Enduring Peacekeeping Ethos",
+        "publisher": "Journal of the United Service Institution of India",
+        "author": "Col (Dr) KK Sharma (Retd)",
+        "url": "https://www.usiofindia.org/pdf/20240712152228.pdf",
+        "publishedDate": "2024-06",
+        "dateNote": "Vol. CLIV, No. 636, April-June 2024 issue.",
+        "accessedDate": "2026-12-07",
+        "sourceClass": "academic",
+        "fullyRead": true,
+        "pages": "267",
+        "excerpt": "Indian Army's medical contribution to the international cause started on 20 Nov 1950, with the landing of 60 Para Field Ambulance unit in the Port of Pusan, on the southern tip of Korea. Lieutenant Colonel AG Rangaraj and his paratroopers served in the battle zone with the Commonwealth troops, while a part of the unit under Major NB Banerjee worked in the field hospitals in Taegu. They also trained local doctors and nurses so that they could take care of the wounded soldiers."
+      }
+    ],
+    "claims": [
+      {
+        "claimId": "C01",
+        "text": "Commanded by Lieutenant Colonel (Dr) A.G. Rangaraj, the 60 Parachute Field Ambulance of the Indian Army Medical Corps landed at Pusan on 20 November 1950 as a non-combatant UN medical unit and served until February 1954.",
+        "status": "confirmed",
+        "sourceIds": [
+          "S01",
+          "S03",
+          "S04",
+          "S06"
+        ],
+        "central": true
+      },
+      {
+        "claimId": "C02",
+        "text": "The initial contingent numbered 346 personnel (17 officers and 329 other ranks, including surgical specialists and medical/nursing staff) and split between forward support and rear hospitals (such as Taegu/Daegu), also training local Korean doctors and nurses.",
+        "status": "confirmed",
+        "sourceIds": [
+          "S03",
+          "S04",
+          "S05",
+          "S06"
+        ],
+        "central": true
+      },
+      {
+        "claimId": "C03",
+        "text": "During the late-1950 winter withdrawal, lacking vehicles for their medical stores, the medics formed a human bucket chain from the Han River to fill an abandoned steam locomotive's boiler and crossed south shortly before the bridge was destroyed, earning the nickname 'Bucket Brigade'.",
+        "status": "confirmed",
+        "sourceIds": [
+          "S03",
+          "S04"
+        ],
+        "central": true
+      },
+      {
+        "claimId": "C04",
+        "text": "In March 1951, a surgical team led by Lt Col Rangaraj parachuted during Operation Tomahawk alongside roughly 4,000 US troops and performed about 103 field operations, improvising wind and snow shelters from discarded parachutes.",
+        "status": "confirmed",
+        "sourceIds": [
+          "S03",
+          "S04"
+        ],
+        "central": false
+      },
+      {
+        "claimId": "C05",
+        "text": "Affectionately named the 'Maroon Angels' by wounded personnel and Korean civilians after their maroon berets, the unit treated roughly two lakh patients (about 1.95 to 2.2 lakh across official and press records) and performed over 2,300 field surgeries.",
+        "status": "confirmed",
+        "sourceIds": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05"
+        ],
+        "central": true
+      },
+      {
+        "claimId": "C06",
+        "text": "Awards and honours included the US Meritorious Unit Commendation (1951), the President's Trophy (1955), and Maha Vir Chakras to Lt Col A.G. Rangaraj and Major Nirode Baran Banerjea, alongside six Vir Chakras, one Bar to Vir Chakra, and 25 Mentions-in-Despatches.",
+        "status": "confirmed",
+        "sourceIds": [
+          "S01",
+          "S03",
+          "S04"
+        ],
+        "central": false
+      },
+      {
+        "claimId": "C07",
+        "text": "The unit is commemorated at the Indo-Korean Friendship Park in Delhi Cantonment (inaugurated 26 March 2021) and the Indian War Memorial at Imjingak Park, Seoul (inaugurated 21 May 2026); South Korea also issued a 1951 500-won stamp and honoured Lt Col Rangaraj as Korean War Hero of the Month in July 2020.",
+        "status": "confirmed",
+        "sourceIds": [
+          "S01",
+          "S02",
+          "S03",
+          "S05"
+        ],
+        "central": false
+      },
+      {
+        "claimId": "C08",
+        "text": "Sources differ on exact totals and unit makeup: PIB (2021) gives ~1,95,000 cases and ~2,300 surgeries; The Tribune and The Hindu cite ~200,000 patients; a Korean Cultural Centre release in The Indian Express cites 2.2 lakh and 2,324 surgeries (plus 627 personnel over the full tour vs 346 initial contingent); and The Tribune specifies 17 officers and 329 other ranks including women doctors and nursing officers whereas The Hindu writes '346 men'.",
+        "status": "disputed",
+        "sourceIds": [
+          "S02",
+          "S03",
+          "S04",
+          "S05"
+        ],
+        "central": false,
+        "note": "Discrepancy noted transparently; script uses cautious rounded figures and inclusive phrasing."
+      }
+    ],
+    "excluded": [
+      {
+        "text": "Bridge-destruction clock hours and tactical enemy-lines movement details during the December 1950 withdrawal and Operation Tomahawk (S03, S04)",
+        "reason": "Excluded under documentary safety guidelines: no operational timelines, clock times, routes, or tactical blow-by-blow."
+      },
+      {
+        "text": "Verbatim quote attributed to 'Lt Gen Richard Gate' in The Tribune (S03)",
+        "reason": "Single-source attribution where the officer's name/spelling ('Richard Gate') is not corroborated in S04 ('a U.S. commander'); excluded rather than risking misattribution."
+      },
+      {
+        "text": "Detailed history of the post-armistice Custodian Force of India (CFI / NNRC, 1953-1954) under Lt Gen K.S. Thimayya (S01, S02)",
+        "reason": "Distinct post-armistice mission; kept separate so 60 Parachute Field Ambulance's 1950-1954 medical role is not conflated with CFI."
+      },
+      {
+        "text": "Unreconciled fatality figure (2 unit deaths in S05 vs 26 Indian soldiers across the Korean War in S03) presented as one statistic",
+        "reason": "Omitted from narration rather than mixing unit-specific and broader Korean War numbers."
+      }
+    ],
+    "uncertainties": [
+      "Patient and surgery totals differ slightly (PIB 2021 cites ~1,95,000 cases and ~2,300 surgeries; The Tribune and The Hindu cite ~200,000; The Indian Express quoting a Korean Cultural Centre release cites 2.2 lakh and 2,324 surgeries). The script uses cautious rounded phrasing.",
+      "Staffing counts differ between the 346-member initial contingent (S03 specifies 17 officers and 329 other ranks including women doctors and nursing officers; S04 writes '346 men') and the 627 cumulative personnel rotated over the tour (S05).",
+      "The 1952 archival colour photograph (Inger Schulstad / Municipal Archives of Trondheim, CC BY 2.0) documents 60 Parachute Field Ambulance personnel alongside NORMASH doctor Inger Schulstad without naming the Indian personnel individually; it is presented strictly as a unit photograph."
+    ]
+  },
+  "script": {
+    "lines": [
+      {
+        "lineId": "L01",
+        "text": "1950 mein Bharat ne jung mein paratroopers bheje, bina kisi hathiyaar ke.",
+        "kind": "narration",
+        "claimIds": [
+          "C01"
+        ],
+        "start": 0.455,
+        "end": 4.634
+      },
+      {
+        "lineId": "L02",
+        "text": "Korean War mein ladai ki jagah, Bharat ne ek airborne medical unit bheji.",
+        "kind": "narration",
+        "claimIds": [
+          "C01"
+        ],
+        "start": 4.898,
+        "end": 9.216
+      },
+      {
+        "lineId": "L03",
+        "text": "20 November 1950 ko Lieutenant Colonel A.G. Rangaraj ke saath 346 doctors, nurses aur medics Pusan pahunche.",
+        "kind": "narration",
+        "claimIds": [
+          "C01",
+          "C02"
+        ],
+        "start": 9.433,
+        "end": 17.049
+      },
+      {
+        "lineId": "L04",
+        "text": "Ek hissa forward camps gaya, aur doosre ne Taegu mein local staff ko train kiya.",
+        "kind": "narration",
+        "claimIds": [
+          "C02"
+        ],
+        "start": 17.204,
+        "end": 21.461
+      },
+      {
+        "lineId": "L05",
+        "text": "December ki sardi mein wapsi ke waqt, medical saamaan ke liye gaadiyan nahi thi.",
+        "kind": "narration",
+        "claimIds": [
+          "C03"
+        ],
+        "start": 21.523,
+        "end": 25.238
+      },
+      {
+        "lineId": "L06",
+        "text": "Tab medics ne ek band padi steam train ko khud chalu kiya.",
+        "kind": "narration",
+        "claimIds": [
+          "C03"
+        ],
+        "start": 25.362,
+        "end": 28.025
+      },
+      {
+        "lineId": "L07",
+        "text": "Han River se baltiyon ki chain se boiler bhara, aur pul tootne se pehle train nikal gayi.",
+        "kind": "narration",
+        "claimIds": [
+          "C03"
+        ],
+        "start": 28.148,
+        "end": 32.282
+      },
+      {
+        "lineId": "L08",
+        "text": "Is himmat ke baad unka naam pada, Bucket Brigade.",
+        "kind": "narration",
+        "claimIds": [
+          "C03"
+        ],
+        "start": 32.467,
+        "end": 34.991
+      },
+      {
+        "lineId": "L09",
+        "text": "March 1951 mein Operation Tomahawk mein unki surgical team parachute se utri.",
+        "kind": "narration",
+        "claimIds": [
+          "C04"
+        ],
+        "start": 35.563,
+        "end": 39.851
+      },
+      {
+        "lineId": "L10",
+        "text": "Barf aur hawa mein purane parachutes ke niche 103 field operations kiye gaye.",
+        "kind": "narration",
+        "claimIds": [
+          "C04"
+        ],
+        "start": 40.176,
+        "end": 44.155
+      },
+      {
+        "lineId": "L11",
+        "text": "February 1954 tak unhone kareeb do lakh sainikon aur nagrikon ka ilaaj kiya.",
+        "kind": "narration",
+        "claimIds": [
+          "C01",
+          "C05"
+        ],
+        "start": 44.604,
+        "end": 48.598
+      },
+      {
+        "lineId": "L12",
+        "text": "Kareeb do hazaar teen sau surgeries hui, aur do Maha Vir Chakra mile.",
+        "kind": "narration",
+        "claimIds": [
+          "C05",
+          "C06"
+        ],
+        "start": 48.876,
+        "end": 52.375
+      },
+      {
+        "lineId": "L13",
+        "text": "Aaj Delhi aur Imjingak Park, Seoul ka Indian War Memorial unhe yaad karta hai.",
+        "kind": "narration",
+        "claimIds": [
+          "C07"
+        ],
+        "start": 52.653,
+        "end": 56.523
+      },
+      {
+        "lineId": "L14",
+        "text": "Maroon berets ki pehchan, yeh the The Maroon Angels, 60 Parachute Field Ambulance.",
+        "kind": "reveal",
+        "claimIds": [
+          "C05",
+          "C07"
+        ],
+        "start": 56.879,
+        "end": 62.251
+      }
+    ],
+    "pronunciation": [
+      {
+        "term": "60 Parachute Field Ambulance",
+        "say": "Sixty Paira-shoot Field Ambulance",
+        "note": "unit name"
+      },
+      {
+        "term": "paratroopers",
+        "say": "paira-troopers",
+        "note": "airborne troops"
+      },
+      {
+        "term": "parachutes",
+        "say": "paira-shoots",
+        "note": "equipment plural"
+      },
+      {
+        "term": "parachute",
+        "say": "paira-shoot",
+        "note": "equipment singular"
+      },
+      {
+        "term": "Lieutenant Colonel",
+        "say": "Lef-ti-nent Kur-nal",
+        "note": "rank"
+      },
+      {
+        "term": "A.G. Rangaraj",
+        "say": "Eh Jee Rangaraj",
+        "note": "commander"
+      },
+      {
+        "term": "Korean War",
+        "say": "Ko-ree-an War",
+        "note": "conflict"
+      },
+      {
+        "term": "Pusan",
+        "say": "Poo-saan",
+        "note": "Korean port"
+      },
+      {
+        "term": "Taegu",
+        "say": "Teh-goo",
+        "note": "Korean city"
+      },
+      {
+        "term": "Han River",
+        "say": "Haahn River",
+        "note": "river"
+      },
+      {
+        "term": "Bucket Brigade",
+        "say": "Backet Brigade",
+        "note": "nickname"
+      },
+      {
+        "term": "Operation Tomahawk",
+        "say": "Operation Tom-a-hawk",
+        "note": "operation name"
+      },
+      {
+        "term": "Maha Vir Chakra",
+        "say": "Mahaaveer Chak-ra",
+        "note": "gallantry award"
+      },
+      {
+        "term": "Imjingak Park",
+        "say": "Im-jin-gaak Paark",
+        "note": "memorial park"
+      },
+      {
+        "term": "Seoul",
+        "say": "Soul",
+        "note": "capital city"
+      },
+      {
+        "term": "Maroon Angels",
+        "say": "Maroon Ayn-jals",
+        "note": "unit nickname"
+      },
+      {
+        "term": "1950",
+        "say": "nine-teen fifty",
+        "note": "year"
+      },
+      {
+        "term": "1951",
+        "say": "nine-teen fifty one",
+        "note": "year"
+      },
+      {
+        "term": "1954",
+        "say": "nine-teen fifty four",
+        "note": "year"
+      },
+      {
+        "term": "346",
+        "say": "teen sau chhiyaalis",
+        "note": "initial strength"
+      },
+      {
+        "term": "103",
+        "say": "ek sau teen",
+        "note": "operations count"
+      },
+      {
+        "term": "20",
+        "say": "twenty",
+        "note": "date"
+      }
+    ]
+  },
+  "storyboard": {
+    "shots": [
+      {
+        "shotId": "SH01",
+        "lineIds": [
+          "L01"
+        ],
+        "purpose": "Hook: unarmed paratrooper medics in maroon berets at a snowy camp",
+        "environment": "env_tent_camp_snow",
+        "timeOfDay": "dawn",
+        "weather": "snow",
+        "transition": "dip",
+        "camera": {
+          "move": "establish_glide",
+          "framing": "wide",
+          "side": 1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": -0.9,
+            "z": 0.4,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": 0.7,
+            "z": -0.2,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_officer",
+            "x": 0,
+            "z": -1.1,
+            "pose": "look",
+            "facing": "front",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_nurse",
+            "x": 1.6,
+            "z": -1.3,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_crates",
+            "x": -2.2,
+            "z": -1.4
+          }
+        ],
+        "onScreenText": {
+          "text": "THE MAROON ANGELS | Korea, 1950",
+          "kind": "title"
+        },
+        "audioCue": "Crisp opening hook over winter wind ambience",
+        "accuracyNote": "Illustrative reconstruction of unarmed 60 Para Field Ambulance personnel in a snowy field camp; generic procedural camp and period olive uniform silhouettes without weapons.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH02",
+        "lineIds": [
+          "L02"
+        ],
+        "purpose": "Context: India chooses an airborne medical unit instead of combat troops",
+        "environment": "env_airfield",
+        "timeOfDay": "day",
+        "weather": "clear",
+        "transition": "dip",
+        "camera": {
+          "move": "low_angle",
+          "framing": "wide",
+          "focus": [
+            0,
+            3.3,
+            -12
+          ],
+          "side": 1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_officer",
+            "x": -0.9,
+            "z": 3.4,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": 0.1,
+            "z": 3.1,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": 1,
+            "z": 3.2,
+            "pose": "look",
+            "facing": "left",
+            "expr": "neutral"
+          }
+        ],
+        "vehicles": [
+          {
+            "assetId": "veh_transport_aircraft",
+            "motion": "parked",
+            "from": [
+              1,
+              0,
+              -22
+            ],
+            "to": [
+              9,
+              0,
+              -22
+            ]
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_crates",
+            "x": 2.1,
+            "z": 1.6
+          }
+        ],
+        "onScreenText": {
+          "text": "November 1950 | Non-combatant UN Medical Unit",
+          "kind": "date"
+        },
+        "audioCue": "Distant airfield prop hum",
+        "accuracyNote": "Illustrative reconstruction of airborne medical deployment; generic airfield and transport aircraft silhouette (not a specific 1950 airframe).",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH03",
+        "lineIds": [
+          "L03"
+        ],
+        "purpose": "Arrival at Pusan port on 20 November 1950",
+        "environment": "env_coast",
+        "timeOfDay": "overcast",
+        "weather": "clear",
+        "transition": "dip",
+        "camera": {
+          "move": "follow",
+          "framing": "medium",
+          "focus": 0,
+          "side": 1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_officer",
+            "x": -2.5,
+            "z": 0,
+            "pose": "march",
+            "facing": "right",
+            "expr": "stern",
+            "walkTo": [
+              1.5,
+              0
+            ]
+          },
+          {
+            "assetId": "chr_para_medic_nurse",
+            "x": -3.8,
+            "z": -0.6,
+            "pose": "walk",
+            "facing": "right",
+            "expr": "neutral",
+            "walkTo": [
+              0.2,
+              -0.6
+            ]
+          },
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": -5,
+            "z": 0.4,
+            "pose": "walk",
+            "facing": "right",
+            "expr": "neutral",
+            "walkTo": [
+              -1,
+              0.4
+            ]
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": -6.2,
+            "z": -0.3,
+            "pose": "walk",
+            "facing": "right",
+            "expr": "neutral",
+            "walkTo": [
+              -2.2,
+              -0.3
+            ]
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_crates",
+            "x": 2.6,
+            "z": -2.2
+          }
+        ],
+        "onScreenText": {
+          "text": "PUSAN, KOREA | 20 November 1950",
+          "kind": "place"
+        },
+        "audioCue": "Harbour water and steady footsteps",
+        "accuracyNote": "Illustrative reconstruction of disembarkation at Pusan; generic coastal shore and unarmed personnel (figure in front is generic, not a likeness of Lt Col A.G. Rangaraj).",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH04",
+        "lineIds": [
+          "L04"
+        ],
+        "purpose": "Split mission: treating patients and training local medical staff inside hospital tent",
+        "environment": "env_tent_interior",
+        "timeOfDay": "day",
+        "weather": "clear",
+        "transition": "dip",
+        "camera": {
+          "move": "static_creep",
+          "framing": "wide",
+          "side": 1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_nurse",
+            "x": -0.7,
+            "z": -1.6,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "relief"
+          },
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": 0,
+            "z": -2.2,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_civilian_woman",
+            "x": 0.7,
+            "z": -1.5,
+            "pose": "stand",
+            "facing": "left",
+            "expr": "neutral"
+          }
+        ],
+        "onScreenText": {
+          "text": "TAEGU & FORWARD CAMPS",
+          "kind": "place"
+        },
+        "audioCue": "Quiet tent interior ambience",
+        "accuracyNote": "Illustrative reconstruction of field care and training of local Korean medical staff inside a generic canvas hospital tent.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH05",
+        "lineIds": [
+          "L05"
+        ],
+        "purpose": "Winter withdrawal: stepping out into deep snow with no transport vehicles",
+        "environment": "env_tent_camp_snow",
+        "timeOfDay": "overcast",
+        "weather": "snow",
+        "transition": "doorway",
+        "camera": {
+          "move": "lead",
+          "framing": "wide",
+          "focus": 0,
+          "side": -1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": 0,
+            "z": -2.4,
+            "pose": "walk",
+            "facing": "front",
+            "expr": "stern",
+            "walkTo": [
+              0,
+              1.4
+            ]
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": -1,
+            "z": -1.8,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "nervous"
+          },
+          {
+            "assetId": "chr_para_medic_nurse",
+            "x": 0.9,
+            "z": -2,
+            "pose": "stand",
+            "facing": "left",
+            "expr": "stern"
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_crates",
+            "x": -1.5,
+            "z": -2.5
+          }
+        ],
+        "onScreenText": {
+          "text": "DECEMBER 1950 | Winter Withdrawal",
+          "kind": "date"
+        },
+        "audioCue": "Cold wind and crunching snow footsteps",
+        "accuracyNote": "Illustrative reconstruction of winter withdrawal without vehicles; generic snowy camp and stacked medical supply crates.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH06",
+        "lineIds": [
+          "L06"
+        ],
+        "purpose": "Resourcefulness: medics improvising fire and fuel to restart an abandoned steam locomotive",
+        "environment": "env_coast",
+        "timeOfDay": "overcast",
+        "weather": "snow",
+        "transition": "dip",
+        "camera": {
+          "move": "push_in",
+          "framing": "medium",
+          "focus": 0,
+          "side": -1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_officer",
+            "x": 0,
+            "z": -0.2,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": -1.2,
+            "z": 0.2,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": 1.2,
+            "z": 0.1,
+            "pose": "stand",
+            "facing": "left",
+            "expr": "neutral"
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_campfire",
+            "x": -1.5,
+            "z": -1
+          },
+          {
+            "assetId": "prp_crates",
+            "x": 1.8,
+            "z": -1.4
+          }
+        ],
+        "audioCue": "Crackling wood fire and winter wind",
+        "accuracyNote": "Illustrative reconstruction of preparing fuel and salvaging medical stores during the December 1950 withdrawal; no steam locomotive model exists in the studio library.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH07",
+        "lineIds": [
+          "L07",
+          "L08"
+        ],
+        "purpose": "The Bucket Brigade: human bucket chain along the Han River before crossing south",
+        "environment": "env_coast",
+        "timeOfDay": "overcast",
+        "weather": "snow",
+        "transition": "cut",
+        "camera": {
+          "move": "lateral",
+          "framing": "wide",
+          "focus": [
+            0,
+            0,
+            -1
+          ],
+          "side": 1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": -2.4,
+            "z": -1.2,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": -1.3,
+            "z": -0.8,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_nurse",
+            "x": -0.2,
+            "z": -0.4,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": 0.9,
+            "z": 0,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": 2,
+            "z": 0.4,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "relief"
+          },
+          {
+            "assetId": "chr_para_medic_officer",
+            "x": 3,
+            "z": 0.7,
+            "pose": "stand",
+            "facing": "left",
+            "expr": "stern"
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_crates",
+            "x": 3.5,
+            "z": -1.2
+          },
+          {
+            "assetId": "prp_campfire",
+            "x": 2.5,
+            "z": -1.6
+          }
+        ],
+        "onScreenText": {
+          "text": "HAN RIVER | Bucket Brigade",
+          "kind": "label"
+        },
+        "audioCue": "River ambience and determined human activity",
+        "accuracyNote": "Illustrative reconstruction of the Bucket Brigade human chain drawing water from the Han River; generic river shore and unarmed medics.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH08",
+        "lineIds": [
+          "L09"
+        ],
+        "purpose": "March 1951 airborne deployment during Operation Tomahawk",
+        "environment": "env_himalaya_snow",
+        "timeOfDay": "dawn",
+        "weather": "clear",
+        "transition": "dip",
+        "camera": {
+          "move": "low_angle",
+          "framing": "medium",
+          "focus": [
+            0,
+            3,
+            -12
+          ],
+          "side": 1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_officer",
+            "x": -0.9,
+            "z": -4.2,
+            "pose": "look",
+            "facing": "front",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": 0,
+            "z": -4.8,
+            "pose": "look",
+            "facing": "front",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": 0.9,
+            "z": -4.3,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          }
+        ],
+        "vehicles": [
+          {
+            "assetId": "veh_transport_aircraft",
+            "motion": "flyby",
+            "from": [
+              -11,
+              9.8,
+              -36
+            ],
+            "to": [
+              11,
+              10.2,
+              -36
+            ]
+          }
+        ],
+        "onScreenText": {
+          "text": "MARCH 1951 | Operation Tomahawk",
+          "kind": "date"
+        },
+        "audioCue": "Aircraft flyby overhead",
+        "accuracyNote": "Illustrative reconstruction of the March 1951 airborne medical drop; generic transport aircraft silhouette and cold hilly terrain, no routes or tactical detail.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH09",
+        "lineIds": [
+          "L10"
+        ],
+        "purpose": "103 emergency field surgeries performed in wind and snow under improvised shelters",
+        "environment": "env_tent_camp_snow",
+        "timeOfDay": "overcast",
+        "weather": "snow",
+        "transition": "dip",
+        "camera": {
+          "move": "push_in",
+          "framing": "medium",
+          "focus": [
+            0,
+            -0.55,
+            0
+          ],
+          "side": -1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_nurse",
+            "x": -0.85,
+            "z": -0.3,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": 0.85,
+            "z": -0.2,
+            "pose": "stand",
+            "facing": "left",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_army_soldier_fieldcap",
+            "x": 0,
+            "z": -0.1,
+            "pose": "sit",
+            "facing": "front",
+            "expr": "relief"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": -1.45,
+            "z": -1.1,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_bell_tent",
+            "x": 2.4,
+            "z": -2.2
+          },
+          {
+            "assetId": "prp_crates",
+            "x": -1.8,
+            "z": -2.4
+          }
+        ],
+        "audioCue": "Cold wind over calm medical care",
+        "accuracyNote": "Illustrative reconstruction of 103 field operations performed in harsh winter weather; generic tents represent improvised parachute shelters, non-graphic.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH10",
+        "lineIds": [
+          "L11"
+        ],
+        "purpose": "Serving through February 1954, treating roughly two lakh soldiers and civilians",
+        "environment": "env_tent_camp",
+        "timeOfDay": "golden",
+        "weather": "clear",
+        "transition": "dip",
+        "camera": {
+          "move": "orbit_lite",
+          "framing": "medium",
+          "side": 1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": -0.6,
+            "z": 0,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "relief"
+          },
+          {
+            "assetId": "chr_civilian_woman",
+            "x": 0.05,
+            "z": 0.25,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "relief_open"
+          },
+          {
+            "assetId": "chr_civilian_boy",
+            "x": 0.65,
+            "z": 0.4,
+            "pose": "wave",
+            "facing": "front",
+            "expr": "grin"
+          },
+          {
+            "assetId": "chr_para_medic_nurse",
+            "x": 1.25,
+            "z": -0.2,
+            "pose": "stand",
+            "facing": "left",
+            "expr": "relief"
+          },
+          {
+            "assetId": "chr_civilian_elder_man",
+            "x": -1.25,
+            "z": -0.4,
+            "pose": "stand",
+            "facing": "right",
+            "expr": "relief"
+          }
+        ],
+        "crowd": {
+          "pool": [
+            "chr_civilian_man",
+            "chr_civilian_woman",
+            "chr_para_medic_beret",
+            "chr_para_medic_turban"
+          ],
+          "count": 14,
+          "area": [
+            -7,
+            -12,
+            7,
+            -6
+          ],
+          "pose": "stand",
+          "seed": 19,
+          "context": "gathering"
+        },
+        "onScreenText": {
+          "text": "1950 to 1954 | Humanitarian Care",
+          "kind": "label"
+        },
+        "audioCue": "Warm hopeful underscore moment",
+        "accuracyNote": "Illustrative reconstruction depicting long-term medical aid to soldiers and local civilians through February 1954; generic camp and generic figures.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH11",
+        "lineIds": [
+          "L12"
+        ],
+        "purpose": "Honours and Maha Vir Chakras awarded for service in Korea",
+        "environment": "env_parade_ground",
+        "timeOfDay": "golden",
+        "weather": "clear",
+        "transition": "dip",
+        "camera": {
+          "move": "low_angle",
+          "framing": "wide",
+          "focus": [
+            0,
+            1.4,
+            -0.8
+          ],
+          "side": -1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_officer",
+            "x": -1.1,
+            "z": 0.2,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "stern"
+          },
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": -0.35,
+            "z": 0.4,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": 0.4,
+            "z": 0.4,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_nurse",
+            "x": 1.15,
+            "z": 0.2,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "relief"
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_flag_india",
+            "x": 0.9,
+            "z": -2.4
+          }
+        ],
+        "onScreenText": {
+          "text": "2 Maha Vir Chakras | Unit Honours",
+          "kind": "label"
+        },
+        "audioCue": "Dignified brass or snare accent",
+        "accuracyNote": "Illustrative reconstruction on a generic parade ground honouring the unit's gallantry and service awards; national flag drawn to specification.",
+        "reconstruction": true
+      },
+      {
+        "shotId": "SH12",
+        "lineIds": [
+          "L13"
+        ],
+        "purpose": "Closing tribute at the memorials in Delhi and Imjingak Park, Seoul",
+        "environment": "env_memorial",
+        "timeOfDay": "golden",
+        "weather": "clear",
+        "transition": "dip",
+        "camera": {
+          "move": "orbit_lite",
+          "framing": "wide",
+          "focus": [
+            0,
+            3.2,
+            -10
+          ],
+          "side": 1
+        },
+        "actors": [
+          {
+            "assetId": "chr_para_medic_beret",
+            "x": -1.6,
+            "z": -5.6,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          },
+          {
+            "assetId": "chr_para_medic_turban",
+            "x": 1.6,
+            "z": -5.6,
+            "pose": "stand",
+            "facing": "front",
+            "expr": "neutral"
+          }
+        ],
+        "props": [
+          {
+            "assetId": "prp_wreath",
+            "x": 0,
+            "z": -6.2
+          },
+          {
+            "assetId": "prp_flag_india",
+            "x": -3.6,
+            "z": -7.2
+          }
+        ],
+        "onScreenText": {
+          "text": "INDIAN WAR MEMORIAL | Imjingak Park, Seoul",
+          "kind": "place"
+        },
+        "audioCue": "Solemn memorial resonance leading into unit reveal",
+        "accuracyNote": "Generic memorial plaza representing the Indo-Korean Friendship Park (Delhi) and Indian War Memorial at Imjingak Park (Seoul); not an architectural likeness.",
+        "reconstruction": true
+      }
+    ]
+  },
+  "reveal": {
+    "mode": "unit",
+    "lineId": "L14",
+    "name": "60 Para Field Ambulance",
+    "designationAtTime": "The Maroon Angels · 1950-1954",
+    "idLine": "Unarmed airborne medics honoured at Delhi and Imjingak Park, Seoul",
+    "holdSeconds": 7,
+    "image": {
+      "file": "assets/reveal-60para-1952.jpg",
+      "kind": "photograph",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Schulstad_med_personell_fra_Indian_Parachute_Field_Ambulance_(1952)_(16004480302).jpg",
+      "credit": "Inger Schulstad / Municipal Archives of Trondheim (cropped)",
+      "licence": "CC BY 2.0",
+      "aiGenerated": false
+    },
+    "backdropEnvironment": "env_memorial"
+  },
+  "credits": {
+    "slateLines": [
+      "Press Information Bureau, Ministry of Defence",
+      "Journal of the United Service Institution of India",
+      "The Tribune · The Hindu · The Indian Express"
+    ],
+    "slateSeconds": 2.5,
+    "descriptionNote": "During the Korean War (November 1950 to February 1954), India's 60 Parachute Field Ambulance served as an unarmed UN airborne medical unit under Lieutenant Colonel A.G. Rangaraj, treating roughly two lakh soldiers and civilians and performing around 2,300 field surgeries."
+  },
+  "assets": [
+    {
+      "assetId": "env_tent_camp_snow",
+      "role": "snowy field camp exterior",
+      "status": "library"
+    },
+    {
+      "assetId": "env_airfield",
+      "role": "airborne deployment airfield",
+      "status": "library"
+    },
+    {
+      "assetId": "env_coast",
+      "role": "Pusan port and Han River bank",
+      "status": "library"
+    },
+    {
+      "assetId": "env_tent_interior",
+      "role": "field hospital tent interior",
+      "status": "library"
+    },
+    {
+      "assetId": "env_himalaya_snow",
+      "role": "cold hilly terrain for airborne jump",
+      "status": "library"
+    },
+    {
+      "assetId": "env_tent_camp",
+      "role": "field camp exterior (non-snow)",
+      "status": "library"
+    },
+    {
+      "assetId": "env_parade_ground",
+      "role": "unit honours parade ground",
+      "status": "library"
+    },
+    {
+      "assetId": "env_memorial",
+      "role": "memorial plaza and reveal backdrop",
+      "status": "library"
+    },
+    {
+      "assetId": "veh_transport_aircraft",
+      "role": "generic transport aircraft silhouette",
+      "status": "library"
+    },
+    {
+      "assetId": "prp_crates",
+      "role": "medical supply crates",
+      "status": "library"
+    },
+    {
+      "assetId": "prp_campfire",
+      "role": "wood/coal fire for boiler scene",
+      "status": "library"
+    },
+    {
+      "assetId": "prp_bell_tent",
+      "role": "field medical shelter tent",
+      "status": "library"
+    },
+    {
+      "assetId": "prp_flag_india",
+      "role": "National Flag of India",
+      "status": "library"
+    },
+    {
+      "assetId": "prp_wreath",
+      "role": "memorial wreath",
+      "status": "library"
+    },
+    {
+      "assetId": "chr_army_soldier_fieldcap",
+      "role": "patient soldier silhouette (unarmed)",
+      "status": "library"
+    },
+    {
+      "assetId": "chr_civilian_woman",
+      "role": "local civilian and hospital trainee",
+      "status": "library"
+    },
+    {
+      "assetId": "chr_civilian_man",
+      "role": "local civilian patient",
+      "status": "library"
+    },
+    {
+      "assetId": "chr_civilian_boy",
+      "role": "local child",
+      "status": "library"
+    },
+    {
+      "assetId": "chr_civilian_elder_man",
+      "role": "local elder civilian",
+      "status": "library"
+    },
+    {
+      "assetId": "chr_para_medic_beret",
+      "role": "unarmed paratrooper-medic (maroon beret)",
+      "status": "approved"
+    },
+    {
+      "assetId": "chr_para_medic_turban",
+      "role": "unarmed Sikh paratrooper-medic (maroon turban)",
+      "status": "approved"
+    },
+    {
+      "assetId": "chr_para_medic_officer",
+      "role": "unarmed medical unit officer (maroon beret)",
+      "status": "approved"
+    },
+    {
+      "assetId": "chr_para_medic_nurse",
+      "role": "unarmed nursing/medical officer (maroon beret)",
+      "status": "approved"
+    },
+    {
+      "assetId": "img_reveal_60_para_1952",
+      "role": "1952 colour archival photograph of 60 Parachute Field Ambulance in Korea",
+      "status": "approved"
+    }
+  ],
+  "blockers": [],
+  "safetyReview": {
+    "noAttackTimeline": true,
+    "noWeaponDetail": true,
+    "noTacticalDetail": true,
+    "noFabricatedQuotes": true,
+    "noGraphicContent": true,
+    "reconstructionLabelled": true,
+    "publicFigureContextOk": true,
+    "noDehumanisingLanguage": true,
+    "mapsCompliant": true,
+    "musicAppropriate": true,
+    "reviewer": "agy (gemini-4-hydrogen-xhigh)",
+    "reviewedAt": "2026-12-07T05:11:45.374Z",
+    "notes": "Humanitarian medical unit documentary; unarmed figures only (rifle: false), no clock times, no routes/tactics, no graphic content, zero lint hits, CC BY 2.0 archival reveal photo credited accurately.",
+    "scriptHash": "1d2ad24800b7f963"
+  },
+  "history": [
+    {
+      "at": "2026-12-07T04:02:06.851Z",
+      "event": "approved",
+      "by": "user",
+      "userSaid": "make 3"
+    },
+    {
+      "at": "2026-12-07T04:34:54.029Z",
+      "event": "safety_review",
+      "reviewer": "agy (gemini-4-hydrogen-xhigh)",
+      "scriptHash": "f13c7f299829f29f"
+    },
+    {
+      "at": "2026-12-07T04:35:05.698Z",
+      "event": "tts",
+      "provider": "cartesia",
+      "generated": 1,
+      "cached": 0
+    },
+    {
+      "at": "2026-12-07T04:35:48.732Z",
+      "event": "timing",
+      "source": "cartesia_word_timestamps"
+    },
+    {
+      "at": "2026-12-07T04:35:50.848Z",
+      "event": "mix",
+      "lufs": -14.2,
+      "truePeak": -2.4
+    },
+    {
+      "at": "2026-12-07T04:40:56.343Z",
+      "event": "tts",
+      "provider": "cartesia",
+      "generated": 1,
+      "cached": 0
+    },
+    {
+      "at": "2026-12-07T04:40:56.496Z",
+      "event": "timing",
+      "source": "cartesia_word_timestamps"
+    },
+    {
+      "at": "2026-12-07T04:40:58.725Z",
+      "event": "mix",
+      "lufs": -14.2,
+      "truePeak": -2.4
+    },
+    {
+      "at": "2026-12-07T04:45:01.454Z",
+      "event": "tts",
+      "provider": "cartesia",
+      "generated": 1,
+      "cached": 0
+    },
+    {
+      "at": "2026-12-07T04:45:01.617Z",
+      "event": "timing",
+      "source": "cartesia_word_timestamps"
+    },
+    {
+      "at": "2026-12-07T04:45:03.694Z",
+      "event": "mix",
+      "lufs": -14.1,
+      "truePeak": -2.4
+    },
+    {
+      "at": "2026-12-07T04:53:58.001Z",
+      "event": "render",
+      "profile": "preview",
+      "seconds": 163.6
+    },
+    {
+      "at": "2026-12-07T04:59:01.472Z",
+      "event": "qa",
+      "which": "preview",
+      "passed": true
+    },
+    {
+      "at": "2026-12-07T05:11:45.375Z",
+      "event": "safety_review",
+      "reviewer": "agy (gemini-4-hydrogen-xhigh)",
+      "scriptHash": "1d2ad24800b7f963"
+    },
+    {
+      "at": "2026-12-07T05:11:45.634Z",
+      "event": "timing",
+      "source": "cartesia_word_timestamps"
+    },
+    {
+      "at": "2026-12-07T05:30:11.768Z",
+      "event": "render",
+      "profile": "preview",
+      "seconds": 155.4
+    },
+    {
+      "at": "2026-12-07T05:30:21.109Z",
+      "event": "qa",
+      "which": "preview",
+      "passed": true
+    },
+    {
+      "at": "2026-12-07T05:42:14.650Z",
+      "event": "render",
+      "profile": "final",
+      "seconds": 422.3
+    },
+    {
+      "at": "2026-12-07T05:44:35.068Z",
+      "event": "qa",
+      "which": "final",
+      "passed": true
+    },
+    {
+      "at": "2026-12-07T05:57:51.125Z",
+      "event": "delivered"
+    }
+  ],
+  "voice": {
+    "provider": "cartesia",
+    "voiceId": "6303e5fb-a0a7-48f9-bb1a-dd42c216dc5d",
+    "modelId": "sonic-3",
+    "language": "hi",
+    "audioFile": "voice/narration.wav",
+    "timestampsFile": "voice/timestamps.json",
+    "durationSec": 62.251,
+    "textHash": "ab08a45ffd7acd5d",
+    "timingSource": "cartesia_word_timestamps",
+    "generatedAt": "2026-12-07T04:45:01.454Z",
+    "mixFile": "voice/mix.wav"
+  },
+  "captions": {
+    "file": "captions.srt"
+  },
+  "render": {
+    "preview": {
+      "file": "renders/preview/2026-12-07-the-maroon-angels-india-s-unarmed-medics_preview.mp4",
+      "profile": "preview",
+      "at": "2026-12-07T05:30:11.765Z",
+      "planHash": "e9fa8e89f3dbb20b",
+      "metrics": {
+        "seconds": 155.4,
+        "frames": 1991,
+        "renderFps": 12.81,
+        "realtimeFactor": 0.427,
+        "memory": {
+          "nodeRssPeakMB": 734,
+          "systemUsedBeforeMB": 4061,
+          "systemUsedPeakMB": 4486,
+          "systemDeltaPeakMB": 425,
+          "totalMB": 15780
+        },
+        "gl": "vulkan",
+        "concurrency": 2,
+        "scale": 0.5
+      },
+      "machine": {
+        "cpu": "Intel(R) Core(TM) i3-3240 CPU @ 3.40GHz",
+        "logicalCores": 4,
+        "ramGB": 15.4,
+        "gpu": "unknown",
+        "os": "Linux 7.0.0-44-generic",
+        "node": "v22.22.0"
+      }
+    },
+    "final": {
+      "file": "renders/final/2026-12-07-the-maroon-angels-india-s-unarmed-medics_final.mp4",
+      "profile": "final",
+      "at": "2026-12-07T05:42:14.647Z",
+      "planHash": "64bc55965322f158",
+      "metrics": {
+        "seconds": 422.3,
+        "frames": 1991,
+        "renderFps": 4.71,
+        "realtimeFactor": 0.157,
+        "memory": {
+          "nodeRssPeakMB": 734,
+          "systemUsedBeforeMB": 4204,
+          "systemUsedPeakMB": 5355,
+          "systemDeltaPeakMB": 1151,
+          "totalMB": 15780
+        },
+        "gl": "vulkan",
+        "concurrency": 2,
+        "scale": 1
+      },
+      "machine": {
+        "cpu": "Intel(R) Core(TM) i3-3240 CPU @ 3.40GHz",
+        "logicalCores": 4,
+        "ramGB": 15.4,
+        "gpu": "unknown",
+        "os": "Linux 7.0.0-44-generic",
+        "node": "v22.22.0"
+      }
+    }
+  },
+  "qa": {
+    "preview": {
+      "passed": true,
+      "at": "2026-12-07T05:30:21.103Z",
+      "report": "qa/preview/QA_REPORT.md"
+    },
+    "final": {
+      "passed": true,
+      "at": "2026-12-07T05:44:35.058Z",
+      "report": "qa/final/QA_REPORT.md"
+    },
+    "humanReview": {
+      "passed": true,
+      "reviewer": "agy (gemini-4-hydrogen-xhigh)",
+      "at": "2026-12-07T05:50:00Z",
+      "checks": {
+        "watchedWithSound": true,
+        "captionsMatchAndSafeArea": true,
+        "revealPhotoLicenceCreditPeriod": true,
+        "noUnsafeOperationalDetail": true,
+        "sourcesSlateAndNoEmEnDashes": true
+      },
+      "notes": "Inspected 1080x1920 final contact_sheet.png, reveal.png, settled reveal frame (61.5s), SH12 memorial frame (53.5s), closing sources slate (65.2s), and extracted MP4 audio stream (66.37s). All 14 automated QA checks pass (-14.2 LUFS, -2.4 dBTP). Captions match Hinglish narration cleanly inside safe area; unarmed medics wear olive drab and maroon headgear; aircraft flyby and Indian tricolour flag frame cleanly; reveal displays the genuine 1952 colour photograph of 60 Parachute Field Ambulance with CC BY 2.0 credit (Inger Schulstad / Municipal Archives of Trondheim). Minor non-blocking note: during SH12 orbit_lite (53.5s), a baked memorial-plaza tree partially occludes the right-side background figure prior to the reveal fade."
+    }
+  }
+}

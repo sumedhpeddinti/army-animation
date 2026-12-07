@@ -1,0 +1,512 @@
+{
+  "kind": "pitch-batch",
+  "schemaVersion": "1.0",
+  "batchId": "2026-12-07",
+  "createdAt": "2026-12-07T03:50:30.843Z",
+  "researcher": "antigravity",
+  "status": "selected",
+  "selectedPitchId": "P2026-12-07-3",
+  "diversityNote": "Three distinct services, eras and formats: (1) person-led IAF Aviation Medicine & women-in-service milestone (1968–2005); (2) joint Indian Navy and IAF humanitarian evacuation event (Operation Rahat, Yemen, 2015); (3) lesser-known Indian Army Medical Corps airborne peacekeeping/humanitarian unit in the Korean War (60 Parachute Field Ambulance, 1950–1954).",
+  "pitches": [
+    {
+      "pitchId": "P2026-12-07-1",
+      "rank": 1,
+      "slot": "person",
+      "workingTitle": "From a 1971 Forward Airbase to First Woman Air Marshal",
+      "hook": "In 1971 a young Air Force doctor treated personnel under blackouts and air raids, then went on to conduct physiological research in the Arctic and become the IAF's first woman Air Marshal.",
+      "storyType": "person",
+      "mainSubject": {
+        "name": "Air Marshal Dr. Padma Bandopadhyay (Retd.)",
+        "kind": "person",
+        "living": true
+      },
+      "eventDate": {
+        "display": "1968–2005 (service career; milestones in 1971, 1989–1990 and 2004)",
+        "start": "1968",
+        "end": "2005",
+        "precision": "year"
+      },
+      "synopsis": "A young Indian Air Force medical officer posted at a forward airbase in Punjab first faced severe tests caring for premature infants without reliable electricity in 1970 and then treating personnel round the clock during 1971 war air raids. Alongside her husband, a fellow Air Force officer, she became part of the first husband-and-wife team decorated with the Vishisht Seva Medal at the same presidential investiture ceremony in 1973. She went on to qualify as India's first woman aerospace medicine specialist in 1975 and the first woman armed forces officer to complete the Defence Services Staff College course at Wellington in 1978. In the winter of 1989–1990 she became the first Indian woman to conduct physiological research in the Arctic, contributing to protocols for preventing high-altitude sickness. After serving nearly four decades, she broke a major service barrier in 2004 by becoming the Indian Air Force's first woman Air Marshal.",
+      "whyInteresting": "Connects wartime medical dedication in 1971, rare Arctic and high-altitude aviation physiology research, and a landmark milestone for women in the Indian Armed Forces.",
+      "reelFit": "Strong visual contrasts across existing library environments (airfield, medical tent interior, Arctic snow terrain and parade ground) building naturally to a verified photo reveal.",
+      "claims": [
+        {
+          "claimId": "C01",
+          "text": "Dr. Padma Bandopadhyay became the first woman promoted to the rank of Air Marshal in the Indian Air Force (2004) and the second woman in the Indian Armed Forces to reach a three-star rank.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S03",
+            "S04",
+            "S05"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C02",
+          "text": "During the 1971 Indo-Pak War she led a medical team providing round-the-clock care at a forward operational airbase in Punjab under air raids, and she and Flight Lieutenant Satinath Bandopadhyay became the first husband-and-wife team awarded the Vishisht Seva Medal at the same investiture ceremony in 1973.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C03",
+          "text": "She became India's first woman aerospace medicine specialist (1975), the first woman in the armed forces to complete the Defence Services Staff College course (1978), and in winter 1989–1990 the first Indian woman to conduct physiological research in the Arctic, later supporting high-altitude acclimatization and telemedicine.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S03"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C04",
+          "text": "Earlier in Punjab in 1970, she cared for three premature newborns weighing under one kilogram without modern facilities or steady electricity, all of whom survived.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01"
+          ],
+          "central": false
+        },
+        {
+          "claimId": "C05",
+          "text": "She was awarded the Param Vishisht Seva Medal in 2006 after retiring in 2005 and received the Padma Shri for Medicine (2020 list, conferred in November 2021).",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S04"
+          ],
+          "central": false
+        },
+        {
+          "claimId": "C06",
+          "text": "In a November 2021 interview with Hindustan Times, she stated that fear of capture as prisoners of war should not be used to bar women from combat roles.",
+          "status": "attributed",
+          "sourceIds": [
+            "S03"
+          ],
+          "central": false,
+          "note": "Direct attribution to her 2021 interview."
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "S01",
+          "title": "Padma Shri Citation: Air Marshal Dr. (Smt.) Padma Bandopadhyay, PVSM, AVSM, VSM (Retd.)",
+          "publisher": "Ministry of Home Affairs, Government of India (Padma Awards Portal)",
+          "url": "https://padmaawards.gov.in/Document/pdf/CitationsForTickets%5C2020%5C202031.pdf",
+          "publishedDate": "2020",
+          "dateNote": "2020 Padma Shri citation booklet entry; physical investiture took place in November 2021.",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "During the 1971 Indo-Pak war, the proactive approach of the medical team led by her... saved lives and limbs of the soldiers and air warriors in the forward operational air base in Punjab... Flt. Lt. Satinath and Flt. Lt. (Mrs) Padma Bandopadhyay were both awarded Vishisht Seva Medal (VSM), thereby becoming the first ever husband and wife team to be awarded by the President at the same Investiture Ceremony... First Indian Lady to have conducted research in the Icy Arctic in 1989-90... First Lady Air Marshal of the Indian Air Forces."
+        },
+        {
+          "sourceId": "S02",
+          "title": "Presidential Awards to IAF personnel on the eve of Republic Day-2006",
+          "publisher": "Press Information Bureau, Government of India (Ministry of Defence)",
+          "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=15146&reg=48&lang=2",
+          "publishedDate": "2006-01-26",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "PVSM: Air Marshal – ... (Mrs) Padma Bandopadhyay (Retd) AVSM VSM."
+        },
+        {
+          "sourceId": "S03",
+          "title": "‘Fear of getting captured as POWs shouldn’t be held against women’",
+          "publisher": "Hindustan Times",
+          "author": "Isha Sahai Bhatnagar",
+          "url": "https://www.hindustantimes.com/india-news/fear-of-getting-captured-as-pows-shouldn-t-be-held-against-women-padma-awardee-101636616664276.html",
+          "publishedDate": "2021-11-11",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "Padmavathy Bandopadhyay, the first woman Indian Air Force (IAF) officer promoted to the Air Marshal rank who was decorated with the fourth-highest civilian award Padma Shri on Tuesday... Bandopadhyay, a recipient of Param Vishisht Seva, Ati Vishisht, and Vishisht Seva medals who joined the IAF in 1968, was the second woman to be promoted to a three-star rank. She was also the first Indian woman to conduct scientific research at the North Pole."
+        },
+        {
+          "sourceId": "S04",
+          "title": "2020 Padma awards: 119 awardees from diverse backgrounds",
+          "publisher": "The Indian Express",
+          "author": "Divya A",
+          "url": "https://indianexpress.com/article/india/2020-padma-awards-winners-7613899/",
+          "publishedDate": "2021-11-09",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "Among those awarded the Padma Shri was Air Marshal Dr Padma Bandopadhyay (retd.). The decorated former flight surgeon was the first woman to be promoted to the rank of Air Marshal in the IAF and the second woman in the forces to be promoted to a three-star rank."
+        },
+        {
+          "sourceId": "S05",
+          "title": "High-flying Nairs first couple to both get Air Marshal rank in Indian Air Force",
+          "publisher": "The Times of India",
+          "author": "Rajat Pandit",
+          "url": "https://timesofindia.indiatimes.com/india/high-flying-nairs-first-couple-to-both-get-air-marshal-rank-in-indian-air-force/articleshow/104660590.cms",
+          "publishedDate": "2023-10-24",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "Air Marshal Sadhna Nair is only the second woman officer who has served throughout in the IAF... to be promoted to the rank of Air Marshal. The first was Air Marshal Padma Bandopadhyay (retd). Another woman doctor who reached the three-star rank was Surgeon Vice Admiral Punita Arora (retd) in the Navy."
+        }
+      ],
+      "confidence": "high",
+      "confidenceNote": "Central milestones are directly confirmed by the official Padma Shri 2020 citation (S01), PIB Republic Day 2006 release (S02) and multiple independent national dailies (S03–S05).",
+      "disagreements": "The 2020 Padma citation calls her 'First Lady Air Marshal of the Indian Air Forces and all other Air Forces of the World', whereas Indian news reports (S03–S05) frame her specifically as the IAF's first woman Air Marshal and second three-star woman officer in the Indian Armed Forces (after Surgeon Vice Admiral Punita Arora). S01 notes AFMC graduation in 1967 while S03 notes IAF commissioning in 1968.",
+      "visualPotential": "Forward airfield medical tent under night blackout, snow terrain representing the 1989–1990 Arctic physiological research, IAF uniform parade ground and CC BY-SA 4.0 polaroid reveal.",
+      "reveal": {
+        "type": "person",
+        "subject": "Air Marshal Dr. Padma Bandopadhyay, PVSM, AVSM, VSM (Retd.)",
+        "imageAvailability": "licensed_photo",
+        "note": "Real photograph available on Wikimedia Commons: File:Padma_Bandopadhyay.jpg (2012, CC BY-SA 4.0, credit: Mistral&monsoon); official citation portrait also appears in S01."
+      },
+      "risks": {
+        "legal": "Living public veteran; stick strictly to public-record career facts and attributed 2021 interview remarks.",
+        "ethical": "Avoid overclaiming unverified global 'firsts' beyond what press sources corroborate; focus on IAF and Indian Armed Forces milestones.",
+        "safety": "Keep 1971 airbase scene general (medical care during blackouts/air raids) with no operational base vulnerabilities, aircraft combat tactics or graphic injury.",
+        "privacy": "Do not include private family details beyond the jointly cited 1973 VSM award with her husband, who is also named in the official citation.",
+        "copyright": "Wikimedia Commons File:Padma_Bandopadhyay.jpg requires CC BY-SA 4.0 attribution in the reveal credit and video description.",
+        "sensitivity": "Frame the 1971 war service respectfully around medical care and saving lives without jingoism."
+      },
+      "rankScores": {
+        "sourceQuality": 5,
+        "narrative": 4,
+        "audienceInterest": 5,
+        "feasibility": 5
+      }
+    },
+    {
+      "pitchId": "P2026-12-07-2",
+      "rank": 2,
+      "slot": "event",
+      "workingTitle": "Operation Rahat: 6,710 Lives Out of Yemen",
+      "hook": "When conflict closed Yemen's skies and ports in 2015, Indian Navy warships and Air Force transport aircraft turned Djibouti into a rescue bridge for 6,710 people from 48 countries.",
+      "storyType": "rescue",
+      "mainSubject": {
+        "name": "Operation Rahat (2015 Yemen Evacuation)",
+        "kind": "event"
+      },
+      "eventDate": {
+        "display": "March–April 2015",
+        "start": "2015-03",
+        "end": "2015-04",
+        "precision": "month"
+      },
+      "synopsis": "In March 2015, escalating conflict, airstrikes and a no-fly zone over Yemen left over four thousand Indian workers, nurses and families stranded alongside thousands of foreign citizens. Because direct access was restricted, India turned Djibouti across the Bab-el-Mandeb strait into its operational hub, deploying three Indian Navy warships, two passenger vessels, three Indian Air Force transport aircraft and Air India flights. Operating out of contested ports such as Aden, Al-Hudaydah and Al-Mukalla amid shelling, naval crews shuttled evacuees by sea while aircraft carried them onward to Mumbai and Kochi. Diplomatic missions from 33 countries formally requested Indian help, and India ultimately assisted citizens of 48 nations alongside its own nationals. By the time Parliament was given the final count later that year, Operation Rahat had evacuated 6,710 people.",
+      "whyInteresting": "A rare modern tri-service and diplomatic humanitarian evacuation that rescued both Indian citizens and 1,962 foreign nationals from 48 countries under active conflict.",
+      "reelFit": "All core visual building blocks already exist in the studio library (coastal harbour, patrol ship, transport aircraft, airfield, Navy and IAF personnel and diverse civilian evacuees).",
+      "claims": [
+        {
+          "claimId": "C01",
+          "text": "Under Operation Rahat in March–April 2015, India evacuated 6,710 persons from Yemen, comprising 4,748 Indian nationals and 1,962 foreign nationals (final Lok Sabha figures as of December 2015), including citizens from 48 countries.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C02",
+          "text": "India deployed three Indian Navy warships (INS Sumitra, INS Mumbai and INS Tarkash), two civilian passenger ships (Kavaratti and Coral), three Indian Air Force C-17 Globemasters and four Air India aircraft, using Djibouti as the evacuation hub.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S03",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C03",
+          "text": "Indian Navy ships evacuated civilians from Aden, Al-Hudaydah and Al-Mukalla despite active shelling and chaotic dockside crowds, including INS Tarkash carrying 464 evacuees from Aden on 10 April 2015 along with pregnant women, critically ill patients and children.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S03",
+            "S05"
+          ],
+          "central": false
+        },
+        {
+          "claimId": "C04",
+          "text": "During INS Sumitra's opening Aden run, whose kitchen was built for its 100-member crew, sailors vacated their cabins to shelter 349 evacuees.",
+          "status": "single_source",
+          "sourceIds": [
+            "S04"
+          ],
+          "central": false,
+          "note": "Reported by The Indian Express (S04); attribute as reported."
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "S01",
+          "title": "External Affairs Minister Smt. Sushma Swaraj’s Suo-Motu Statement in Lok Sabha on Yemen Evacuation",
+          "publisher": "Press Information Bureau, Government of India (Ministry of External Affairs)",
+          "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=118364&reg=48&lang=2",
+          "publishedDate": "2015-04-20",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "court_or_parliament",
+          "fullyRead": true,
+          "excerpt": "We not only managed to safely evacuate 4,741 Indians but also 1,947 foreign nationals from 48 countries till 18 April under most difficult circumstances... We deployed adequate capacity for evacuation through 5 naval ships and 7 aircrafts. There were 3 Indian navy warships - INS Sumitra, INS Mumbai and INS Tarkash and 2 Indian passenger vessels - Kavaratti and Coral. Out of 7 aircrafts - 3 were Indian Air Force C-17 Globemasters and 4 Air India commercial aircrafts."
+        },
+        {
+          "sourceId": "S02",
+          "title": "Rescue Operations by India (Lok Sabha Reply by MoS MEA Gen. Dr. V.K. Singh)",
+          "publisher": "Press Information Bureau, Government of India (Ministry of External Affairs)",
+          "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=133841&reg=48&lang=2",
+          "publishedDate": "2015-12-23",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "court_or_parliament",
+          "fullyRead": true,
+          "excerpt": "The Government conducted Operation ‘Raahat’ in March-April 2015 for the evacuation of Indian nationals from Yemen... Under this operation, we evacuated 6,710 persons from Yemen, including 4,748 Indians and 1,962 foreign nationals."
+        },
+        {
+          "sourceId": "S03",
+          "title": "Evacuation Operations from YEMEN - ‘OPERATION RAAHAT’",
+          "publisher": "Press Information Bureau, Government of India (Ministry of Defence)",
+          "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=118176&reg=48&lang=2",
+          "publishedDate": "2015-04-12",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "Indian Naval Ship Tarkash evacuated 464 personnel of different nationalities from the war torn city of Aden, Yemen on 10 April 2015... Amongst the evacuees there were four pregnant women, one patient each suffering from cancer and renal failure and two malnourished children... Earlier on 09 Apr 15, INS Sumitra had safely evacuated 349 personnel including some foreign nationals from the Port Al Hodeidah."
+        },
+        {
+          "sourceId": "S04",
+          "title": "Explained: How India evacuated 5000 stranded in Yemen",
+          "publisher": "The Indian Express",
+          "author": "Pranav Kulkarni, Shubhajit Roy, Sushant Singh",
+          "url": "https://indianexpress.com/article/explained/explained-leaving-yemen/",
+          "publishedDate": "2015-04-10",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "INS Sumitra established a bridge between Aden and Djibouti... Two IAF C-17 Globemasters flew 9 sorties to Mumbai and 2 to Kochi from Djibouti... INS Sumitra’s kitchen can feed only 100 — its crew. The crew vacated their cabins for the evacuees."
+        },
+        {
+          "sourceId": "S05",
+          "title": "Yemen Evacuation: The night that tested the Navy",
+          "publisher": "The Hindu",
+          "author": "Suhasini Haidar",
+          "url": "https://www.thehindu.com/news/national/Yemen-Evacuation-Riot-like-situation-as-Saudi-air-strikes-pound-Aden/article60329240.ece",
+          "publishedDate": "2015-04-13",
+          "dateNote": "Published 13 April 2015; article page shows updated timestamp 28 November 2021.",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "In the choppy waters of war-torn Yemen, amid strafing and crossfire, the officers and seamen had to brave heavy odds, as on April 10... 'Our men have been working as a sea bridge without respite, to bring Indian citizens out of Yemen, stopping in Djibouti only to make them disembark and then going back into the war zone,' Naval PRO Captain D.K. Sharma said."
+        }
+      ],
+      "confidence": "high",
+      "confidenceNote": "Directly supported by two Lok Sabha records (S01, S02), an MoD PIB release (S03) and two contemporaneous national newspapers (S04, S05).",
+      "disagreements": "Mid-operation press reports (S04, S05, 10–13 April 2015) report ~5,600+ total evacuees (4,640 Indians and ~960 foreigners from 41 countries), whereas EAM Sushma Swaraj's 20 April statement (S01) reports 6,688 till 18 April (4,741 Indians and 1,947 foreigners from 48 countries) and MoS MEA Gen. V.K. Singh's 23 December reply (S02) gives the final tally of 6,710 (4,748 Indians and 1,962 foreigners). S03 also states 464 total aboard INS Tarkash on 10 April while listing 46 Indians and 422 other nationals (468 sum).",
+      "visualPotential": "Harbour evacuation onto a patrol ship, airlift transport aircraft on an airfield, distant smoke on the horizon (no close-up violence), closing on a group/platform reveal.",
+      "reveal": {
+        "type": "group",
+        "subject": "Indian Navy crews, IAF aircrew, Air India crews and diplomatic teams of Operation Rahat",
+        "imageAvailability": "official_photo_with_terms",
+        "note": "Official Indian Navy photographs on Wikimedia Commons under GODL-India: File:Evacuees_queue_up_for_boarding_INS_Tarkash_(02).jpg and File:INS_Sumitra_(P59).jpg."
+      },
+      "risks": {
+        "legal": "None significant; use official parliamentary figures and attribute press accounts.",
+        "ethical": "Avoid triumphalism or demonising any party in the Yemen conflict; keep focus strictly on humanitarian evacuation.",
+        "safety": "Do not depict weapon models, close-up gunfire, combat tactics or graphic injury; show distant smoke and civilian boarding only.",
+        "privacy": "Do not identify private evacuees beyond official public mention (and avoid graphic detail on the single Indian fatality reported in S03/S05).",
+        "copyright": "Use GODL-India attribution for Indian Navy photographs.",
+        "sensitivity": "Keep geopolitical references strictly neutral and factual; avoid unauthorised border maps."
+      },
+      "rankScores": {
+        "sourceQuality": 5,
+        "narrative": 4,
+        "audienceInterest": 4,
+        "feasibility": 5
+      }
+    },
+    {
+      "pitchId": "P2026-12-07-3",
+      "rank": 3,
+      "slot": "lesser_known",
+      "workingTitle": "The Maroon Angels: India's Unarmed Medics in Korea",
+      "hook": "In 1950 India sent 346 unarmed paratrooper-medics to Korea, where they restarted an abandoned steam train with river buckets and treated around two lakh wounded.",
+      "storyType": "institution",
+      "mainSubject": {
+        "name": "60 Parachute Field Ambulance",
+        "kind": "unit"
+      },
+      "eventDate": {
+        "display": "November 1950 – February 1954",
+        "start": "1950-11",
+        "end": "1954-02",
+        "precision": "month"
+      },
+      "synopsis": "When the Korean War broke out in 1950, India declined a combat role and instead sent an airborne medical unit, the 60 Parachute Field Ambulance, under Lieutenant Colonel A.G. Rangaraj. Landing at Pusan in November 1950, the unit split between forward surgical support and local hospitals, and during the winter withdrawal found itself stranded without transport for its vital medical equipment. Unwilling to abandon their stores, the medics formed a human bucket chain from the Han River to fill an abandoned steam locomotive's boiler and crossed south shortly before the bridge was destroyed. In March 1951 a surgical team also parachuted with United Nations forces during Operation Tomahawk to perform emergency operations in the field. Serving in Korea until February 1954, these unarmed medics treated roughly two lakh soldiers and civilians, earned the title Maroon Angels, and are honoured at memorials in Delhi and Seoul.",
+      "whyInteresting": "A surprisingly little-known post-Independence Indian military mission where airborne medics saved lives on both battlefield and civilian fronts without carrying out combat duties.",
+      "reelFit": "Snowy tent-camp and medical tent interior assets fit naturally, closing on a unit and war-memorial reveal.",
+      "claims": [
+        {
+          "claimId": "C01",
+          "text": "Commanded by Lieutenant Colonel A.G. Rangaraj, the 60 Parachute Field Ambulance arrived in Pusan on 20 November 1950 as a non-combatant UN medical unit and served until February 1954.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S03",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C02",
+          "text": "During the late-1950 withdrawal, lacking vehicles for their medical stores, the unit restarted an abandoned steam locomotive using water carried in buckets from the Han River and crossed the bridge south shortly before it was destroyed, earning the nickname 'Bucket Brigade'.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S03",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C03",
+          "text": "Affectionately called the 'Maroon Angels' by wounded personnel and Korean civilians, the unit treated roughly two lakh patients (about 1.95 to 2.2 lakh across official and press records) and performed over 2,300 field surgeries; Lt Col Rangaraj and Major N.B. Banerjea received the Maha Vir Chakra.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C04",
+          "text": "A surgical team under Lt Col Rangaraj parachuted during Operation Tomahawk in March 1951, performing roughly 103 field operations.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S03",
+            "S04"
+          ],
+          "central": false
+        },
+        {
+          "claimId": "C05",
+          "text": "The unit is commemorated at the Indo-Korean Friendship Park in Delhi Cantonment (2021) and the Indian War Memorial at Imjingak Park, Seoul (inaugurated 21 May 2026).",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03"
+          ],
+          "central": false
+        },
+        {
+          "claimId": "C06",
+          "text": "Sources differ on exact totals and unit makeup: PIB (2021) gives ~1,95,000 cases and ~2,300 surgeries; The Tribune and The Hindu cite ~200,000 patients; a Korean Cultural Centre release in The Indian Express cites 2.2 lakh and 2,324 surgeries (plus 627 personnel over the full tour vs 346 initial contingent); and The Tribune specifies 17 officers and 329 other ranks including women doctors and nursing officers whereas The Hindu writes '346 men'.",
+          "status": "disputed",
+          "sourceIds": [
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ],
+          "central": false,
+          "note": "Discrepancy noted transparently; script uses cautious rounded figures."
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "S01",
+          "title": "Raksha Mantri and Minister of Patriots & Veterans Affairs, Republic of Korea inaugurate Indian War Memorial in Seoul",
+          "publisher": "Press Information Bureau, Government of India (Ministry of Defence)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2263556&reg=3&lang=1",
+          "publishedDate": "2026-05-21",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "The 60 Para Field Ambulance, commanded by Lt Col (Dr) AG Rangaraj, Maha Vir Chakra, earned widespread recognition for its exemplary medical service & dedication in treating thousands of wounded soldiers and civilians under extremely challenging conditions of crossfire. Their unmatched bravery and humanitarian approach earned them the title of ‘Maroon Angels’, given to them by the wounded soldiers and civilian population of RoK."
+        },
+        {
+          "sourceId": "S02",
+          "title": "Indo-Korean Friendship Park Inaugurated by Mr Suh Wook, Hon'ble Minister of National Defence, Republic of Korea",
+          "publisher": "Press Information Bureau, Government of India (Ministry of Defence)",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1707844&reg=48&lang=2",
+          "publishedDate": "2021-03-26",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "The five pillars raised in the backdrop of General Thimayya’s statue are embossed with details of operations carried out by 60 Parachute Field Ambulance during the Korean war where they had treated about 1,95,000 cases, and performed about 2,300 field surgeries."
+        },
+        {
+          "sourceId": "S03",
+          "title": "New war memorial in Korea with its link to India’s first overseas military mission",
+          "publisher": "The Tribune",
+          "author": "Vijay Mohan",
+          "url": "https://www.tribuneindia.com/news/india/new-war-memorial-in-korea-with-its-link-to-indias-first-overseas-military-mission/",
+          "publishedDate": "2026-05-23",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "On November 20, 1950, the Indian Army's 60 Para Field Ambulance... landed at Pusan in Korea... The troops formed a human chain with buckets to draw water from the nearby Han river to fill the locomotive's boilers... and crossed the bridge over the Han just a few hours before it was destroyed, earning the moniker ‘Bucket Brigade’."
+        },
+        {
+          "sourceId": "S04",
+          "title": "The doctor-heroes of war",
+          "publisher": "The Hindu",
+          "author": "D.P. Ramachandran",
+          "url": "https://www.thehindu.com/opinion/open-page/the-doctor-heroes-of-war/article17529390.ece",
+          "publishedDate": "2017-03-19",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "India dispatched a medical unit, the 60 Para Field Ambulance, comprising 346 men... commanded by Lieutenant Colonel A.G. Rangaraj... Lacking transport, in a classic case of innovation they engineered an ancient locomotive to life and chugged across the last bridge south before it was blown up... The 60 served in Korea for three and a half years, returning to India only in February 1954."
+        },
+        {
+          "sourceId": "S05",
+          "title": "Korea celebrates the Indian support in the Korean war",
+          "publisher": "The Indian Express",
+          "author": "Vandana Kalra",
+          "url": "https://indianexpress.com/article/lifestyle/art-and-culture/korea-celebrates-the-indian-support-in-the-korean-war-7398347/",
+          "publishedDate": "2021-07-10",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "In July 2020, India’s first paratrooper Lt Col AG Rangaraj was celebrated across South Korea as the ‘Korean War Hero For the Month’... A release from the Korean Centre states, '...the 60 Para Field Ambulance provided assistance to an estimated 2.2 lakh wounded during the war, and performed 2,324 field surgeries.'"
+        }
+      ],
+      "confidence": "high",
+      "confidenceNote": "Confirmed across two Ministry of Defence PIB releases (S01, S02) and three independent national newspapers (S03–S05); minor count differences are explicitly tracked.",
+      "disagreements": "Patient and surgery totals differ slightly (PIB 2021 cites ~1,95,000 cases and ~2,300 surgeries; The Tribune and The Hindu cite ~200,000; The Indian Express quoting a Korean Cultural Centre release cites 2.2 lakh and 2,324 surgeries). S03 mentions women doctors and nursing officers among the 346 initial contingent while S04 calls them '346 men'.",
+      "visualPotential": "Snowy field camp tents, medical tent interior, paratroopers in maroon berets, stylized train silhouette over river bridge, and Imjingak War Memorial / unit reveal.",
+      "reveal": {
+        "type": "unit",
+        "subject": "60 Parachute Field Ambulance ('The Maroon Angels') and the Indian War Memorial at Imjingak Park",
+        "imageAvailability": "official_photo_with_terms",
+        "note": "Official PIB photographs (May 2026, PRID 2263556) depict the Indian War Memorial inauguration in Seoul; an archival 60 Para airlift photograph credited to the Indian Army also appears in The Tribune (May 2026), whose reuse terms would need verification during Stage D."
+      },
+      "risks": {
+        "legal": "Verify reuse licence before using any 1950 archival photographs; PIB memorial photos remain subject to PIB/GoI terms.",
+        "ethical": "Do not conflate 60 Para Field Ambulance (1950–1954) with the later Custodian Force of India (1953–1954) led by Lt Gen K.S. Thimayya, or overstate exact casualty counts.",
+        "safety": "Keep Korean War context non-graphic and humanitarian; no combat tactical walkthroughs or Cold War demonisation.",
+        "privacy": "Historical military unit story; no private individual privacy concerns.",
+        "copyright": "Do not reuse press-handout photographs without explicit licence clearance; rely on verified PIB/GODL assets or original studio scenes.",
+        "sensitivity": "Respectful neutral portrayal of all nations and civilians affected by the Korean War."
+      },
+      "rankScores": {
+        "sourceQuality": 4,
+        "narrative": 5,
+        "audienceInterest": 4,
+        "feasibility": 4
+      }
+    }
+  ],
+  "selection": {
+    "pitchId": "P2026-12-07-3",
+    "userSaid": "make 3",
+    "at": "2026-12-07T04:02:06.851Z",
+    "episodeId": "2026-12-07-the-maroon-angels-india-s-unarmed-medics"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "img_reveal_60_para_1952",
+  "assetType": "image",
+  "displayName": "60 Parachute Field Ambulance personnel in Korea (1952 archival photo)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "licensed",
+    "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)",
+    "createdAt": "2026-12-07",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dr._Schulstad_med_personell_fra_Indian_Parachute_Field_Ambulance_(1952)_(16004480302).jpg",
+      "https://www.flickr.com/photos/trondheim_byarkiv/16004480302/"
+    ],
+    "credit": "Inger Schulstad / Municipal Archives of Trondheim (cropped)",
+    "editHistory": [
+      "2026-12-07: Downloaded original 4298x2677 scan from Wikimedia Commons and cropped to 1000x1210 portrait ratio (x=[110..2321]) for 9:16 polaroid reveal framing without cutting faces."
+    ]
+  },
+  "renderer": {
+    "type": "image-card",
+    "file": "assets/reveal-60para-1952.jpg"
+  },
+  "accuracy": {
+    "confidence": "high",
+    "notes": "Genuine 1952 colour archival photograph taken in Korea by NORMASH photographer Dr. Inger Schulstad, archived by Trondheim Byarkiv (Municipal Archives of Trondheim). Shows Indian Parachute Field Ambulance personnel wearing maroon berets and maroon turbans. Individual Indian personnel are unnamed; presented strictly as a unit photograph.",
+    "reconstructionLabelRequired": false
+  }
+}

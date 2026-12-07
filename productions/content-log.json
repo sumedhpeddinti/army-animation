@@ -1,5 +1,40 @@
 {
   "kind": "content-log",
   "note": "Maintained by ids approve / ids deliver. One entry per pitched, selected or delivered story; used to avoid repeats. Fixtures are never logged.",
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-12-07",
+      "batchId": "2026-12-07",
+      "pitchId": "P2026-12-07-1",
+      "subject": "Air Marshal Dr. Padma Bandopadhyay (Retd.)",
+      "title": "From a 1971 Forward Airbase to First Woman Air Marshal",
+      "state": "pitched"
+    },
+    {
+      "date": "2026-12-07",
+      "batchId": "2026-12-07",
+      "pitchId": "P2026-12-07-2",
+      "subject": "Operation Rahat (2015 Yemen Evacuation)",
+      "title": "Operation Rahat: 6,710 Lives Out of Yemen",
+      "state": "pitched"
+    },
+    {
+      "date": "2026-12-07",
+      "batchId": "2026-12-07",
+      "pitchId": "P2026-12-07-3",
+      "subject": "60 Parachute Field Ambulance",
+      "title": "The Maroon Angels: India's Unarmed Medics in Korea",
+      "state": "selected",
+      "episodeId": "2026-12-07-the-maroon-angels-india-s-unarmed-medics"
+    },
+    {
+      "date": "2026-12-07",
+      "batchId": "2026-12-07",
+      "pitchId": "P2026-12-07-3",
+      "subject": "60 Para Field Ambulance",
+      "title": "The Maroon Angels: India's Unarmed Medics in Korea",
+      "state": "delivered",
+      "episodeId": "2026-12-07-the-maroon-angels-india-s-unarmed-medics"
+    }
+  ]
 }

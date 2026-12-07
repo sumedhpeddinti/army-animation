@@ -5,6 +5,7 @@ import { AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame } from "r
 import { ThreeCanvas } from "@remotion/three";
 import type { Plan, ShotPlan } from "./plan";
 import { World } from "./scene/World";
+import { World2D } from "./scene2d/World2D";
 import { INTERIOR, SKY } from "./scene/environments";
 import { Banners, Captions, OnScreenText, RevealCard, Slate } from "./overlays/Overlays";
 
@@ -36,9 +37,13 @@ export const DefenceShort: React.FC<{ plan: Plan }> = ({ plan }) => {
     {scene && <AbsoluteFill style={{ background: INTERIOR.has(scene.shot.env.kind) ? "#2b3038" : `linear-gradient(180deg, ${tod.top} 0%, ${tod.horizon} 62%, ${tod.fog} 100%)` }} />}
     {!inSlate && <AbsoluteFill style={{ filter: inReveal ? `blur(${interpolate(frame - reveal.from, [0, 18], [0, 8], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}px) saturate(1.08)` : undefined }}>
       {/* during the reveal the scene softens behind the polaroid (a blur, never a dark tint) */}
-      <ThreeCanvas width={plan.width} height={plan.height} dpr={profile.scale} flat gl={{ antialias: profile.antialias, alpha: true, powerPreference: "low-power" }}>
-        {scene && <World {...scene} />}
-      </ThreeCanvas>
+      {plan.renderer === "2d"
+        ? (scene && <World2D {...scene} />)
+        : (
+          <ThreeCanvas width={plan.width} height={plan.height} dpr={profile.scale} flat gl={{ antialias: profile.antialias, alpha: true, powerPreference: "low-power" }}>
+            {scene && <World {...scene} />}
+          </ThreeCanvas>
+        )}
     </AbsoluteFill>}
     {shot && !inReveal && !inSlate && <OnScreenText shot={shot} frame={frame} />}
     {inReveal && <RevealCard r={reveal} frame={frame} />}

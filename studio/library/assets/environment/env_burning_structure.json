@@ -1,0 +1,34 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "env_burning_structure",
+  "assetType": "environment",
+  "displayName": "Burning structure (hut on fire, procedural 2D)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": [
+    "fire",
+    "rescue",
+    "structure",
+    "smoke",
+    "2d"
+  ],
+  "renderer": {
+    "type": "proc-environment",
+    "params": {
+      "kind": "burning_structure",
+      "seed": 7
+    }
+  },
+  "accuracy": {
+    "confidence": "illustrative",
+    "notes": "Generic timber/masonry hut structure with animated procedural fire and smoke FX; non-graphic illustrative rescue setting.",
+    "reconstructionLabelRequired": true
+  }
+}

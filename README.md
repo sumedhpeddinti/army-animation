@@ -11,6 +11,28 @@ get them from the upstream repo if you need them.
 
 ---
 
+## v3 — the 2D build (current)
+
+This build replaces the 3D look with a **flat 2D vector renderer**, and changes three other things:
+
+- **Renderer:** `studio/src/scene2d/` draws every shot with SVG/canvas — flat fills, ink outlines with
+  silhouette/interior/detail weight, parallax camera moves (`push_in`, `snap_zoom`, `close_up`, `whip_pan`),
+  contact shadows, and FX for fire (multi-tongue flames, embers, smoke, firelight spill), water, snow, rain and dust.
+  Set `render.renderer` in `studio/ids.config.json` (or `--renderer 2d|3d`); the 3D path is still there.
+- **Narration is one request.** `ids tts` sends the whole script to Cartesia once and gets a single continuous take;
+  the returned word timestamps are aligned back onto the script lines so shot and caption timing stays exact.
+  (The old per-line path survives as `narrateEpisode(..., { mode: "lines" })`.)
+- **Story selection.** The daily three now follow the "one against odds" mould in
+  `.agents/skills/india-defence-stories/references/story-pitches-and-scripting.md` §1b: one named person, sourced
+  odds, a human stake, one turning point, a short quoted line, a verified honour. Gallantry citations are the
+  preferred primary source.
+- **Rendering on this box:** headless with an Intel iGPU, `angle`/`swiftshader`/`egl` fail with
+  "Error creating WebGL context"; `vulkan` works (`IDS_GL=vulkan`).
+
+Service uniforms are per-service in the asset library: Army olive, Air Force blue-grey, Navy whites.
+
+---
+
 ## Upstream: Claude Animated Shorts
 
 The free Claude skill from the video **"How to Make Viral Animated Shorts Using Claude (Full Workflow)"**.

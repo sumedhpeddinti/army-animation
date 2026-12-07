@@ -32,18 +32,18 @@ PRODUCTION (each command refuses to run if its gate fails)
   review <episode.json> --reviewer <name>  stamp the 10-item safety review onto the current script
   assets:find <query> [--episode ep.json]  search the reusable asset library
   assets:validate                          validate every library asset record
-  tts <episode.json> [--force]             Cartesia narration (needs ${KEY_ENV}); per-line cache
+  tts <episode.json> [--force]             Cartesia narration (needs ${KEY_ENV}); ONE request for the whole script
       [--import narration.wav]             use a manually generated narration (timing estimated)
       [--demo-placeholder]                 FIXTURES ONLY: Windows system voice, never publishable
   timing <episode.json> [--estimate]       apply narration timing to script lines; writes captions.srt
   mix <episode.json>                       loudness-normalised mix (+ ducked licensed music if set)
-  render <episode.json> --profile preview|final|low_memory [--stills 30,600] [--gl swiftshader]
+  render <episode.json> --profile preview|final|low_memory [--renderer 2d|3d] [--stills 30,600] [--gl swiftshader]
          [--allow-estimated-timing] [--allow-fixture]
   qa <episode.json> [--profile preview|final]
   deliver <episode.json>                   final package: video, description, captions, sources, credits
   demo                                     copy the FICTIONAL fixture episode into productions/ (engine test)
   block <episode.json> --stage s --reason "..." [--needs "..."]   /   unblock <episode.json>
-  benchmark <episode.json> [--seconds 10] [--gl angle,swiftshader] [--profiles preview,final]
+  benchmark <episode.json> [--seconds 10] [--renderer 2d|3d] [--gl angle,swiftshader] [--profiles preview,final]
 `;
 
 // ---------- args ----------
@@ -123,6 +123,7 @@ const commands = {
     ok("asset library", lib.size > 0, `${lib.size} assets`);
     try { const st = fs.statfsSync(STUDIO); const gb = (st.bavail * st.bsize) / 2 ** 30; ok("free disk ≥ 3 GB", gb >= 3, `${gb.toFixed(1)} GB free`, "warn"); } catch { /* statfs unsupported */ }
     ok("render GL", true, `${CFG.render.gl} (set IDS_GL=swiftshader for CPU-only rendering)`);
+    ok("render mode", true, `${CFG.render.renderer ?? "3d"} (set IDS_RENDERER=2d|3d or --renderer)`);
     for (const r of rows) log(`${r.pass ? "✓" : r.level === "warn" ? "!" : "✗"} ${r.name}${r.detail ? ` — ${r.detail}` : ""}`);
     const hard = rows.filter((r) => !r.pass && r.level === "error");
     log(hard.length ? `\n${hard.length} problem(s) must be fixed.` : "\nReady." + (getKey() ? "" : ` (Narration stays BLOCKED until ${KEY_ENV} is set.)`));
@@ -366,13 +367,18 @@ const commands = {
   },
 
   render: async () => {
-    need(1, "ids render <episode.json> --profile preview|final|low_memory|high_quality");
+    need(1, "ids render <episode.json> --profile preview|final|low_memory|high_quality [--renderer 2d|3d]");
     const { ep, file, dir } = loadEpisode(pos[0]);
     const profileName = typeof flags.profile === "string" ? flags.profile : CFG.render.defaultProfile;
+    let renderer;
+    if (flags.renderer !== undefined) {
+      if (flags.renderer === true || !["2d", "3d"].includes(String(flags.renderer).toLowerCase())) throw new IdsError("--renderer must be '2d' or '3d'", 2);
+      renderer = String(flags.renderer).toLowerCase();
+    }
     const stage = profileName === "preview" ? "render-preview" : "render-final";
     const probs = gate(ep, dir, stage, { allowEstimatedTiming: !!flags["allow-estimated-timing"], allowFixture: !!flags["allow-fixture"] });
     if (probs.length) { probs.forEach((x) => log(`   - ${x}`)); throw new IdsError(`${stage} gate failed`); }
-    const { plan, profile } = buildPlan(ep, dir, { profileName });
+    const { plan, profile } = buildPlan(ep, dir, { profileName, renderer });
     const gl = typeof flags.gl === "string" ? flags.gl : CFG.render.gl;
     const outDir = path.join(dir, "renders", profileName);
     writeJson(path.join(outDir, "plan.json"), plan);
@@ -382,7 +388,7 @@ const commands = {
       const files = await renderStills({ plan, profile, frames, outDir: path.join(outDir, "stills"), gl, log });
       return files.forEach((f) => log(`still → ${rel(f)}`));
     }
-    log(`rendering ${plan.durationInFrames} frames (${(plan.durationInFrames / plan.fps).toFixed(1)} s) at ${Math.round(1080 * profile.scale)}x${Math.round(1920 * profile.scale)}, gl=${gl}, concurrency ${profile.concurrency}`);
+    log(`rendering ${plan.durationInFrames} frames (${(plan.durationInFrames / plan.fps).toFixed(1)} s) at ${Math.round(1080 * profile.scale)}x${Math.round(1920 * profile.scale)}, renderer=${plan.renderer}, gl=${gl}, concurrency ${profile.concurrency}`);
     const out = path.join(outDir, `${ep.episodeId}_${profileName}.mp4`);
     const m = await renderVideo({ plan, profile, out, gl, concurrency: flags.concurrency ? +flags.concurrency : undefined, log });
     ep.render = { ...(ep.render ?? {}), [profileName === "preview" ? "preview" : "final"]: { file: path.relative(dir, out).replace(/\\/g, "/"), profile: profileName, at: nowIso(), planHash: sha(JSON.stringify(plan)), metrics: { ...m, out: undefined }, machine: machineInfo() } };
@@ -474,23 +480,28 @@ const commands = {
   },
 
   benchmark: async () => {
-    need(1, "ids benchmark <episode.json> [--seconds 10] [--gl angle,swiftshader] [--profiles preview,final]");
+    need(1, "ids benchmark <episode.json> [--seconds 10] [--renderer 2d|3d] [--gl angle,swiftshader] [--profiles preview,final]");
     const { ep, dir } = loadEpisode(pos[0]);
     const seconds = +(flags.seconds ?? 10);
     const gls = String(flags.gl ?? CFG.render.gl).split(",");
     const profiles = String(flags.profiles ?? "preview").split(",");
+    let renderer;
+    if (flags.renderer !== undefined) {
+      if (flags.renderer === true || !["2d", "3d"].includes(String(flags.renderer).toLowerCase())) throw new IdsError("--renderer must be '2d' or '3d'", 2);
+      renderer = String(flags.renderer).toLowerCase();
+    }
     const { renderVideo } = await import("./lib/render.mjs");
     const machine = machineInfo();
     const results = [];
     for (const pn of profiles) for (const gl of gls) {
-      const { plan, profile } = buildPlan(ep, dir, { profileName: pn });
+      const { plan, profile } = buildPlan(ep, dir, { profileName: pn, renderer });
       const start = Math.min(plan.shots[0]?.from ?? 0, plan.durationInFrames - 1);
       const frameRange = [start, Math.min(plan.durationInFrames - 1, start + Math.round(seconds * plan.fps) - 1)];
-      log(`benchmark: profile=${pn} gl=${gl} frames ${frameRange[0]}-${frameRange[1]}`);
+      log(`benchmark: profile=${pn} renderer=${plan.renderer} gl=${gl} frames ${frameRange[0]}-${frameRange[1]}`);
       const out = path.join(STUDIO, ".remotion-tmp", `bench_${pn}_${gl}.mp4`);
       try {
         const m = await renderVideo({ plan, profile, out, gl, frameRange, log: () => {} });
-        results.push({ profile: pn, gl, ...m, out: undefined });
+        results.push({ profile: pn, renderer: plan.renderer, gl, ...m, out: undefined });
         log(`  ${m.frames} frames in ${m.seconds} s → ${m.renderFps} fps, ${m.realtimeFactor}× realtime, node RSS peak ${m.memory.nodeRssPeakMB} MB, system in use peak ${m.memory.systemUsedPeakMB} MB (Δ ${m.memory.systemDeltaPeakMB} MB)`);
       } catch (e) { results.push({ profile: pn, gl, error: String(e.message).slice(0, 300) }); log(`  failed: ${String(e.message).slice(0, 200)}`); }
       fs.rmSync(out, { force: true });

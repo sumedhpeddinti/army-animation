@@ -1,0 +1,48 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "chr_para_medic_turban",
+  "assetType": "character",
+  "displayName": "1950s Unarmed Sikh Paratrooper-Medic (maroon turban)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "India Defence Stories studio (procedural toon-card variant)"
+  },
+  "tags": ["army", "medical", "paratrooper", "sikh", "maroon turban", "unarmed", "1950s"],
+  "realness": "generic",
+  "era": "1950-1954",
+  "service": "army",
+  "role": "Unarmed Sikh airborne medic in maroon turban",
+  "ageRange": "22-40",
+  "renderer": {
+    "type": "toon-card",
+    "params": {
+      "outfit": {
+        "boots": "#241726",
+        "rifle": false,
+        "jacket": "#5b6a43",
+        "pants": "#4d5a39",
+        "hat": "turban",
+        "hatColor": "#7a2430",
+        "waistBelt": "#4a4a32",
+        "pockets": true,
+        "skin": "#c99067",
+        "beard": "#1e1714"
+      },
+      "heightM": 1.77,
+      "expr": "neutral"
+    }
+  },
+  "allowedContexts": ["background", "group", "illustrative reconstruction"],
+  "disallowedContexts": ["as a likeness of a named real person", "armed combat"],
+  "accuracy": {
+    "confidence": "illustrative",
+    "notes": "Period-inspired olive-drab uniform without modern camouflage and unarmed (rifle: false); maroon turban matches the 1952 Municipal Archives of Trondheim colour photograph of 60 Parachute Field Ambulance personnel in Korea.",
+    "simplifiedDetails": ["unit insignia", "rank badges", "turban badge"],
+    "reconstructionLabelRequired": true
+  }
+}

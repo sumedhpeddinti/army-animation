@@ -1,0 +1,35 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "env_battlefield",
+  "assetType": "environment",
+  "displayName": "Historical battlefield (shell-torn field, procedural 2D)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": [
+    "battlefield",
+    "ww1",
+    "historical",
+    "barbed wire",
+    "smoke",
+    "2d"
+  ],
+  "renderer": {
+    "type": "proc-environment",
+    "params": {
+      "kind": "battlefield",
+      "seed": 7
+    }
+  },
+  "accuracy": {
+    "confidence": "illustrative",
+    "notes": "Generic historical shell-torn field with craters, barbed wire pickets, broken trees and drifting smoke; non-graphic, not a specific site.",
+    "reconstructionLabelRequired": true
+  }
+}

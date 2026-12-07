@@ -1,6 +1,6 @@
 {
   "name": "india-defence-stories-studio",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "private": true,
   "description": "Renderer + production CLI for the India Defence Stories skill: native 9:16 low-spec three.js + Remotion shorts, Cartesia narration, schema validation and QA.",
   "type": "module",

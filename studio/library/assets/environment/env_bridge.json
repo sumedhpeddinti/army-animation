@@ -1,0 +1,35 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "env_bridge",
+  "assetType": "environment",
+  "displayName": "Steel truss / Bailey bridge over river (procedural 2D)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": [
+    "bridge",
+    "bailey bridge",
+    "river",
+    "crossing",
+    "engineering",
+    "2d"
+  ],
+  "renderer": {
+    "type": "proc-environment",
+    "params": {
+      "kind": "bridge",
+      "seed": 7
+    }
+  },
+  "accuracy": {
+    "confidence": "illustrative",
+    "notes": "Generic steel truss / Bailey bridge over an animated river; not a likeness of a specific bridge.",
+    "reconstructionLabelRequired": true
+  }
+}

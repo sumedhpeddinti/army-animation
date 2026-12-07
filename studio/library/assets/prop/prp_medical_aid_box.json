@@ -1,0 +1,18 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "prp_medical_aid_box",
+  "assetType": "prop",
+  "displayName": "Medical aid box (white box, red cross, latches)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": ["medical", "first aid", "box", "relief", "medics", "2d"],
+  "renderer": { "type": "proc-prop", "params": { "type": "medical_aid_box" } },
+  "accuracy": { "confidence": "illustrative", "notes": "Generic white medical first-aid case with red cross and metal clasp latches.", "reconstructionLabelRequired": false }
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "chr_para_medic_officer",
+  "assetType": "character",
+  "displayName": "1950s Unarmed Medical Unit Officer (maroon beret)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "India Defence Stories studio (procedural toon-card variant)"
+  },
+  "tags": ["army", "medical", "officer", "maroon beret", "unarmed", "1950s"],
+  "realness": "generic",
+  "era": "1950-1954",
+  "service": "army",
+  "role": "Generic unarmed medical officer in maroon beret",
+  "ageRange": "30-45",
+  "renderer": {
+    "type": "toon-card",
+    "params": {
+      "outfit": {
+        "boots": "#241726",
+        "rifle": false,
+        "jacket": "#5f6b45",
+        "pants": "#55603e",
+        "hat": "beret",
+        "hatColor": "#7a2430",
+        "badge": "#d8b24a",
+        "buttons": "#e0c060",
+        "waistBelt": "#6b4f3a",
+        "pockets": true,
+        "epaulettes": "#4f5a3a",
+        "build": "stout",
+        "skin": "#c99067",
+        "moustache": "#2a201a"
+      },
+      "heightM": 1.76,
+      "expr": "stern"
+    }
+  },
+  "allowedContexts": ["background", "group", "illustrative reconstruction"],
+  "disallowedContexts": ["as a likeness of a named real person", "armed combat"],
+  "accuracy": {
+    "confidence": "illustrative",
+    "notes": "Generic 1950s Army Medical Corps officer silhouette (unarmed, maroon beret, no specific rank pips or medal ribbons); never claimed as a portrait likeness of Lt Col A.G. Rangaraj.",
+    "simplifiedDetails": ["rank insignia", "medals", "unit badges"],
+    "reconstructionLabelRequired": true
+  }
+}

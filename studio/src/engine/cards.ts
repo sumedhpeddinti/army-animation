@@ -6,6 +6,7 @@ import { Pen, bodyFront, bodySide, type Expr, type Outfit } from "./toon";
 export type CardPose = "stand" | "walk" | "march" | "sit" | "wave" | "look";
 export type CardFacing = "left" | "right" | "front" | "back";
 const cache = new Map<string, THREE.CanvasTexture>();
+const urlCache = new Map<string, string>();
 export const PHASES = 8;
 
 export const cardKey = (outfit: Outfit, pose: CardPose, facing: CardFacing, phaseIdx: number, expr: Expr, seed: number, res: number) =>
@@ -48,6 +49,17 @@ export const cardTexture = (outfit: Outfit, pose: CardPose, facing: CardFacing, 
   t.anisotropy = 1;
   cache.set(key, t);
   return t;
+};
+
+/** cached PNG data URL of a character card for 2D SVG rendering (reuses cardTexture directly) */
+export const cardDataUrl = (outfit: Outfit, pose: CardPose, facing: CardFacing, phaseIdx: number, expr: Expr, seed: number, res: number): string => {
+  const key = cardKey(outfit, pose, facing, phaseIdx, expr, seed, res);
+  const hit = urlCache.get(key);
+  if (hit) return hit;
+  const tex = cardTexture(outfit, pose, facing, phaseIdx, expr, seed, res);
+  const url = (tex.image as HTMLCanvasElement).toDataURL("image/png");
+  urlCache.set(key, url);
+  return url;
 };
 
 /** walk-cycle phase index for a time (seconds): ~1.9 steps/s walking, 2 steps/s marching */

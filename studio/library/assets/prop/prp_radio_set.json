@@ -1,0 +1,18 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "prp_radio_set",
+  "assetType": "prop",
+  "displayName": "Field wireless radio set",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": ["radio", "signals", "wireless", "communications", "2d"],
+  "renderer": { "type": "proc-prop", "params": { "type": "radio_set" } },
+  "accuracy": { "confidence": "illustrative", "notes": "Generic field transceiver silhouette with dials and whip antenna; not a specific military radio model.", "reconstructionLabelRequired": false }
+}

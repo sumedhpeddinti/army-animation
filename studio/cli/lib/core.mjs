@@ -13,6 +13,7 @@ export const loadConfig = () => {
   if (process.env.CARTESIA_VOICE_ID) cfg.cartesia.voiceId = process.env.CARTESIA_VOICE_ID;
   if (process.env.CARTESIA_MODEL_ID) cfg.cartesia.modelId = process.env.CARTESIA_MODEL_ID;
   if (process.env.IDS_GL) cfg.render.gl = process.env.IDS_GL;
+  if (process.env.IDS_RENDERER) cfg.render.renderer = process.env.IDS_RENDERER;
   return cfg;
 };
 export const CFG = loadConfig();

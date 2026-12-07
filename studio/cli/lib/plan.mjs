@@ -37,7 +37,17 @@ export const captionChunks = (text, start, end, maxWords = 6) => {
   return chunks.map((c) => { const d = ((end - start) * c.length) / total; const r = { start: t, end: t + d, text: c }; t += d; return r; });
 };
 
-export const buildPlan = (ep, epDir, { profileName = "preview", cfg = CFG, publicRel } = {}) => {
+/** resolve renderer ('3d' | '2d'): explicit option > IDS_RENDERER env > cfg.render.renderer > '3d' default */
+export const resolveRenderer = (explicit, cfg = CFG) => {
+  const envR = cfg === CFG ? process.env.IDS_RENDERER : undefined;
+  const raw = explicit ?? envR ?? cfg.render?.renderer ?? "3d";
+  const r = String(raw).toLowerCase();
+  if (r !== "2d" && r !== "3d") throw new IdsError(`unknown renderer '${raw}' (expected 2d or 3d)`, 2);
+  return r;
+};
+
+export const buildPlan = (ep, epDir, { profileName = "preview", cfg = CFG, publicRel, renderer } = {}) => {
+  const chosenRenderer = resolveRenderer(renderer, cfg);
   const prof = cfg.render.profiles[profileName];
   if (!prof) throw new IdsError(`unknown render profile '${profileName}' (have: ${Object.keys(cfg.render.profiles).join(", ")})`);
   const fps = cfg.video.fps, F = (s) => Math.round(s * fps);
@@ -67,7 +77,7 @@ export const buildPlan = (ep, epDir, { profileName = "preview", cfg = CFG, publi
         return { outfit: rp.outfit, heightM: rp.heightM ?? 1.75, x: a.x ?? (k - (s.actors.length - 1) / 2) * 1.4, z: a.z ?? 0, pose: a.pose ?? "stand",
           facing: a.facing ?? "front", expr: a.expr ?? rp.expr ?? "neutral", walkTo: a.walkTo, seed: (rp.seed ?? hashSeed(a.assetId)) + k * 13 };
       }),
-      vehicles: (s.vehicles ?? []).map((v) => { const rp = get(v.assetId, "vehicle").renderer.params ?? {}; return { type: rp.type, colors: rp.colors, params: { markings: rp.markings !== false }, scale: rp.scale ?? 1, motion: v.motion, from: v.from, to: v.to }; }),
+      vehicles: (s.vehicles ?? []).map((v) => { const rp = get(v.assetId, "vehicle").renderer.params ?? {}; return { type: rp.type, colors: rp.colors, params: { ...rp, markings: rp.markings !== false }, scale: rp.scale ?? 1, motion: v.motion, from: v.from, to: v.to }; }),
       props: (s.props ?? []).map((pr) => { const rp = get(pr.assetId, "prop").renderer.params ?? {}; return { type: rp.type, params: rp, x: pr.x, y: pr.y ?? 0, z: pr.z, scale: pr.scale ?? rp.scale ?? 1, rotY: pr.rotY ?? 0 }; }),
       crowd: s.crowd ? expandCrowd(s.crowd, (id) => get(id, "character")) : null,
       onScreenText: s.onScreenText ?? null, reconstruction: !!s.reconstruction,
@@ -99,7 +109,7 @@ export const buildPlan = (ep, epDir, { profileName = "preview", cfg = CFG, publi
   if (!audio) banners.push("SILENT DRAFT · NO NARRATION YET");
   const lastShot = ep.storyboard.shots[ep.storyboard.shots.length - 1];
   const plan = {
-    planVersion: 1, episodeId: ep.episodeId, title: ep.title, channelName: cfg.channelName, fps, width: cfg.video.width, height: cfg.video.height,
+    planVersion: 1, renderer: chosenRenderer, episodeId: ep.episodeId, title: ep.title, channelName: cfg.channelName, fps, width: cfg.video.width, height: cfg.video.height,
     durationInFrames: F(tl.total), profile: { scale: prof.scale, antialias: prof.antialias, outline: prof.outline, particles: prof.particles },
     audio, captions, showCaptions: ep.captions?.show !== false, shots,
     reveal: { from: F(tl.revealStart), to: F(tl.revealEnd), mode: r.mode, name: r.name, designationAtTime: r.designationAtTime ?? null, idLine: r.idLine, image,

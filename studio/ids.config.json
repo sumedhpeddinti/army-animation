@@ -25,8 +25,9 @@
   },
   "audio": { "targetLufs": -14, "truePeakDb": -1.5, "musicGainDb": -20, "duckDb": 10 },
   "render": {
+    "renderer": "2d",
     "defaultProfile": "preview",
-    "gl": "angle",
+    "gl": "vulkan",
     "profiles": {
       "preview": { "scale": 0.5, "antialias": false, "outline": true, "concurrency": 2, "crf": 28, "particles": 0.5, "x264Preset": "veryfast" },
       "final": { "scale": 1.0, "antialias": true, "outline": true, "concurrency": 2, "crf": 18, "particles": 1.0, "x264Preset": "medium" },
@@ -47,6 +48,7 @@
     "CARTESIA_VOICE_ID": "optional override of cartesia.voiceId",
     "CARTESIA_MODEL_ID": "optional override of cartesia.modelId",
     "IDS_GL": "optional: angle | swiftshader | angle-egl | vulkan (Remotion --gl)",
+    "IDS_RENDERER": "optional: 2d | 3d (overrides render.renderer)",
     "REMOTION_TMP": "optional: temp folder for Remotion bundles (defaults to studio/.remotion-tmp)"
   }
 }

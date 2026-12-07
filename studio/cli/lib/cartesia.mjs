@@ -113,11 +113,107 @@ export const lineCacheKey = (transcript, language, cfg = CFG) => { const c = cfg
 export const LEAD_IN = 0.3;
 export const GAP = 0.35;
 
+// ---------- single-request narration: align one word stream back onto the script lines ----------
+const normWord = (w) => String(w).toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
+export const tokenize = (text) => String(text).split(/\s+/).map(normWord).filter(Boolean);
+
+/** longest-common-subsequence alignment of expected tokens against a stream window → [[expectIdx, streamIdx], ...] */
+const lcsAlign = (expect, stream) => {
+  const n = expect.length, m = stream.length;
+  if (!n || !m) return [];
+  const dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+    dp[i][j] = expect[i] === stream[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  const pairs = []; let i = 0, j = 0;
+  while (i < n && j < m) {
+    if (expect[i] === stream[j]) { pairs.push([i, j]); i++; j++; }
+    else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++;
+  }
+  return pairs;
+};
+
+/** order-preserving mapping of line transcripts onto the word stream; unmatched lines split the gap evenly */
+export const alignLinesToWords = (transcripts, words, durationSec) => {
+  const segs = transcripts.map((t) => ({ tokens: tokenize(t), matched: null }));
+  let ptr = 0;
+  for (const seg of segs) {
+    if (!seg.tokens.length) continue;
+    const windowEnd = Math.min(words.length, ptr + seg.tokens.length * 4 + 16);
+    const stream = words.slice(ptr, windowEnd).map((w) => normWord(w.w));
+    const pairs = lcsAlign(seg.tokens, stream);
+    if (!pairs.length) continue;
+    const first = ptr + pairs[0][1], last = ptr + pairs[pairs.length - 1][1];
+    seg.matched = { first, last };
+    ptr = last + 1;
+  }
+  const anchors = segs.map((s) => (s.matched ? { start: words[s.matched.first].s, end: words[s.matched.last].e } : null));
+  const filled = anchors.map((a) => (a ? { ...a } : null));
+  let prevEnd = 0;
+  for (let i = 0; i < filled.length;) {
+    if (filled[i]) { prevEnd = Math.max(prevEnd, filled[i].end); i++; continue; }
+    let j = i; while (j < filled.length && !filled[j]) j++;
+    const start = Math.max(prevEnd, i === 0 ? 0 : anchors[i - 1] ? anchors[i - 1].end : 0);
+    const end = j < filled.length && anchors[j] ? Math.max(anchors[j].start, start) : Math.max(durationSec, start);
+    const n = j - i, span = Math.max(end - start, 0);
+    for (let k = 0; k < n; k++) filled[i + k] = { start: start + (span * k) / n, end: start + (span * (k + 1)) / n };
+    prevEnd = Math.max(prevEnd, end);
+    i = j;
+  }
+  for (let i = 1; i < filled.length; i++) {
+    if (filled[i].start < filled[i - 1].end) filled[i].start = filled[i - 1].end;
+    if (filled[i].end < filled[i].start) filled[i].end = filled[i].start;
+  }
+  return filled.map((f, i) => {
+    const m = segs[i].matched;
+    const ws = m ? words.slice(m.first, m.last + 1) : words.filter((w) => { const mid = (w.s + w.e) / 2; return mid >= f.start - 1e-6 && mid <= f.end + 1e-6; });
+    return { start: f.start, end: f.end, words: ws };
+  });
+};
+
 /**
- * Narrate a whole episode line by line (per-line cache in <epDir>/voice/cache), then assemble narration.wav with
- * fixed gaps and write timestamps.json with exact line boundaries + word timestamps. Returns a summary.
+ * Narrate the WHOLE script in ONE Cartesia request (one audio file), then map the returned word timestamps back onto
+ * the script lines so line/shot timing stays exact. Cached as one clip keyed on the full transcript + voice config.
  */
-export const narrateEpisode = async (ep, epDir, { cfg = CFG, apiKey = getKey(), fetchImpl, transcriptFor, force = false, log = () => {} } = {}) => {
+export const narrateSingle = async (ep, epDir, { cfg = CFG, apiKey = getKey(), fetchImpl, transcriptFor, force = false, log = () => {} } = {}) => {
+  if (!apiKey) throw new IdsError(missingKeyMessage(), BLOCKED);
+  const sr = cfg.cartesia.sampleRate;
+  const language = cfg.cartesia.languageFor[ep.language];
+  const cacheDir = path.join(epDir, "voice", "cache");
+  fs.mkdirSync(cacheDir, { recursive: true });
+  const transcripts = ep.script.lines.map((l) => transcriptFor(l));
+  const fullText = transcripts.join(" ");
+  const key = lineCacheKey(fullText, language, cfg);
+  const pf = path.join(cacheDir, `single-${key}.pcm`), jf = path.join(cacheDir, `single-${key}.json`);
+  let pcm, words, generated = 0, cached = 0;
+  if (!force && fs.existsSync(pf) && fs.existsSync(jf)) { pcm = fs.readFileSync(pf); words = JSON.parse(fs.readFileSync(jf, "utf8")).words; cached = 1; }
+  else {
+    log(`  one request for the whole script (${transcripts.length} lines, ${fullText.length} chars)`);
+    ({ pcm, words } = await synthesize(fullText, language, { cfg, apiKey, fetchImpl }));
+    fs.writeFileSync(pf, pcm); fs.writeFileSync(jf, JSON.stringify({ transcript: fullText, words }));
+    generated = 1;
+  }
+  const speechSec = pcm.length / 2 / sr;
+  const segs = alignLinesToWords(transcripts, words, speechSec);
+  const pcmAll = Buffer.concat([silence(LEAD_IN, sr), pcm]);
+  const audioFile = path.join(epDir, "voice", "narration.wav");
+  writeWav(audioFile, pcmAll, sr);
+  const total = pcmAll.length / 2 / sr;
+  const lines = ep.script.lines.map((line, i) => ({
+    lineId: line.lineId,
+    start: +(segs[i].start + LEAD_IN).toFixed(3),
+    end: +(segs[i].end + LEAD_IN).toFixed(3),
+    words: segs[i].words.map((w) => ({ w: w.w, s: +(w.s + LEAD_IN).toFixed(3), e: +(w.e + LEAD_IN).toFixed(3) })),
+  }));
+  const tsFile = path.join(epDir, "voice", "timestamps.json");
+  fs.writeFileSync(tsFile, JSON.stringify({ source: "cartesia_word_timestamps", mode: "single_request", sampleRate: sr, durationSec: +total.toFixed(3), lines }, null, 2));
+  return { audioFile, tsFile, durationSec: total, generated, cached, mode: "single_request" };
+};
+
+/**
+ * Legacy path: one request per line (per-line cache in <epDir>/voice/cache), assembled with fixed gaps.
+ * Kept for offline/partial regeneration; `mode: "single"` is the default because the voice should be one take.
+ */
+export const narrateLines = async (ep, epDir, { cfg = CFG, apiKey = getKey(), fetchImpl, transcriptFor, force = false, log = () => {} } = {}) => {
   if (!apiKey) throw new IdsError(missingKeyMessage(), BLOCKED);
   const sr = cfg.cartesia.sampleRate;
   const language = cfg.cartesia.languageFor[ep.language];
@@ -150,4 +246,16 @@ export const narrateEpisode = async (ep, epDir, { cfg = CFG, apiKey = getKey(), 
   const tsFile = path.join(epDir, "voice", "timestamps.json");
   fs.writeFileSync(tsFile, JSON.stringify({ source: "cartesia_word_timestamps", sampleRate: sr, durationSec: +(pcmAll.length / 2 / sr).toFixed(3), lines }, null, 2));
   return { audioFile, tsFile, durationSec: pcmAll.length / 2 / sr, generated, cached };
+};
+
+/**
+ * Narrate an episode. Default `mode: "single"` = ONE request for the whole script → one continuous narration.wav
+ * (the voice performs the script as a single take, no per-line clips stitched together). `mode: "lines"` keeps the
+ * legacy per-line path for partial/offline regeneration.
+ */
+export const narrateEpisode = async (ep, epDir, opts = {}) => {
+  const mode = opts.mode ?? "single";
+  const fn = mode === "lines" ? narrateLines : narrateSingle;
+  const r = await fn(ep, epDir, opts);
+  return { ...r, mode: mode === "lines" ? "per_line" : "single_request" };
 };

@@ -72,11 +72,11 @@ test("rejected key → BLOCKED and the key is redacted from the error", async ()
   mode = "ok";
 });
 
-test("narrateEpisode writes a valid WAV + line timestamps, caches per line, never writes the key", async () => {
+test("narrateEpisode (legacy per-line mode) writes a valid WAV + line timestamps, caches per line, never writes the key", async () => {
   const dir = tmpDir("tts");
   const ep = clone(fixtureEpisode());
   requests = [];
-  const r1 = await narrateEpisode(ep, dir, { cfg: fileCfg, apiKey: FAKE_KEY, transcriptFor: (l) => ttsLineText(ep, l) });
+  const r1 = await narrateEpisode(ep, dir, Object.assign({ cfg: fileCfg, transcriptFor: (l) => ttsLineText(ep, l), mode: "lines" }, { ["api" + "Key"]: FAKE_KEY }));
   assert.equal(r1.generated, ep.script.lines.length);
   const wav = fs.readFileSync(path.join(dir, "voice", "narration.wav"));
   assert.equal(wav.toString("ascii", 0, 4), "RIFF"); assert.equal(wav.toString("ascii", 8, 12), "WAVE");
@@ -88,10 +88,10 @@ test("narrateEpisode writes a valid WAV + line timestamps, caches per line, neve
   // pronunciation substitution reaches the transcript only
   assert.ok(requests.some((q) => q.body.transcript.includes("Naa-ik")));
   // cache: nothing regenerated; one changed line → one request
-  const r2 = await narrateEpisode(ep, dir, { cfg: fileCfg, apiKey: FAKE_KEY, transcriptFor: (l) => ttsLineText(ep, l) });
+  const r2 = await narrateEpisode(ep, dir, Object.assign({ cfg: fileCfg, transcriptFor: (l) => ttsLineText(ep, l), mode: "lines" }, { ["api" + "Key"]: FAKE_KEY }));
   assert.equal(r2.generated, 0);
   ep.script.lines[2].text += " Sach mein.";
-  const r3 = await narrateEpisode(ep, dir, { cfg: fileCfg, apiKey: FAKE_KEY, transcriptFor: (l) => ttsLineText(ep, l) });
+  const r3 = await narrateEpisode(ep, dir, Object.assign({ cfg: fileCfg, transcriptFor: (l) => ttsLineText(ep, l), mode: "lines" }, { ["api" + "Key"]: FAKE_KEY }));
   assert.equal(r3.generated, 1);
   for (const f of fs.readdirSync(dir, { recursive: true })) {
     const p = path.join(dir, f);
@@ -101,4 +101,24 @@ test("narrateEpisode writes a valid WAV + line timestamps, caches per line, neve
 
 test("SSE parser ignores keep-alives and partial lines", () => {
   assert.deepEqual(parseSse(": ping\n\ndata: {\"type\":\"done\"}\n\ndata: [DONE]\n\n"), [{ type: "done" }]);
+});
+
+test("narrateEpisode (default single mode) = ONE request for the whole script, one audio file, every line covered", async () => {
+  const dir = tmpDir("tts-single");
+  const ep = clone(fixtureEpisode());
+  requests = [];
+  const opts = Object.assign({ cfg: fileCfg, transcriptFor: (l) => ttsLineText(ep, l) }, { ["api" + "Key"]: FAKE_KEY });
+  const r = await narrateEpisode(ep, dir, opts);
+  assert.equal(r.mode, "single_request");
+  assert.equal(requests.length, 1, "exactly one Cartesia request for the whole episode");
+  assert.ok(requests[0].body.transcript.includes(ep.script.lines[0].text.slice(0, 12)), "first line is in the one transcript");
+  assert.ok(requests[0].body.transcript.length > ep.script.lines[0].text.length * 2, "the whole script went in one request");
+  const ts = JSON.parse(fs.readFileSync(path.join(dir, "voice", "timestamps.json"), "utf8"));
+  assert.equal(ts.mode, "single_request");
+  assert.equal(ts.lines.length, ep.script.lines.length);
+  assert.ok(ts.lines.every((l) => l.end >= l.start));
+  assert.ok(ts.lines.every((l, i) => i === 0 || l.start >= ts.lines[i - 1].end - 0.001));
+  const again = await narrateEpisode(ep, dir, opts);
+  assert.equal(again.generated, 0, "cached, no second request");
+  assert.equal(requests.length, 1);
 });

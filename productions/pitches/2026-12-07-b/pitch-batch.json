@@ -1,0 +1,522 @@
+{
+  "kind": "pitch-batch",
+  "schemaVersion": "1.0",
+  "batchId": "2026-12-07-b",
+  "createdAt": "2026-12-07T06:51:40.846Z",
+  "researcher": "antigravity",
+  "status": "awaiting_selection",
+  "selectedPitchId": null,
+  "diversityNote": "All three pitches follow the §1b 'one against odds' mould (no famous Param Vir Chakra stories, no unit histories, no peacekeeping or career arcs) across three distinct services, eras and theatres: (1) post-1947 Indian Army high-altitude medical rescue (Captain Anshuman Singh, Kirti Chakra, Siachen Glacier, 2023); (2) Indian Navy single-ship wartime sacrifice (Captain Mahendra Nath Mulla, Maha Vir Chakra, INS Khukri, 1971); (3) pre-1947 Indian Cavalry dispatch action (Lance-Daffadar Gobind Singh, Victoria Cross, Battle of Cambrai, 1917).",
+  "pitches": [
+    {
+      "pitchId": "P2026-12-07-1",
+      "rank": 1,
+      "slot": "person",
+      "workingTitle": "Back Into the Siachen Fire: Captain Anshuman Singh",
+      "hook": "After pulling four to five comrades out of a burning Siachen shelter, an Army doctor turned back into the flames for the life-saving medical supplies.",
+      "storyType": "person",
+      "mainSubject": {
+        "name": "Captain Anshuman Singh",
+        "kind": "person",
+        "living": false
+      },
+      "eventDate": {
+        "display": "19 July 2023",
+        "start": "2023-07-19",
+        "precision": "day"
+      },
+      "synopsis": "Just two months after marrying his college sweetheart following an eight-year wait, Army Medical Corps officer Captain Anshuman Singh was posted to Siachen with the 26th Battalion, The Punjab Regiment. On the night of 19 July 2023, a major fire broke out at the Chandan Complex dropping zone in sub-zero high-altitude winds. Rushing out of his fibreglass hut, he pulled four to five trapped comrades from a smoke-filled adjacent shelter and guided them to safety. Seeing the medical investigation room engulfed, he went back inside his own hut to rescue the life-saving medical aid box, only for wind-whipped flames to trap him inside. He was posthumously awarded the Kirti Chakra, which his widow Smriti Singh and mother Manju Singh received from the President on 5 July 2024.",
+      "whyInteresting": "A young doctor who had already saved four to five comrades chose to re-enter the flames not for glory, but for the emergency medicine his glacier post could not survive without.",
+      "reelFit": "All key environments already exist in the studio library (high-altitude snow terrain, snow tent camp, interior shelter) and a CC BY 4.0 photograph is available for the identity reveal.",
+      "claims": [
+        {
+          "claimId": "C01",
+          "text": "Captain Anshuman Singh of the Army Medical Corps, attached to 26th Battalion The Punjab Regiment under Operation Meghdoot, was serving at Chandan Complex in Siachen when a major fire broke out on the night of 19 July 2023.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S04",
+            "S05"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C02",
+          "text": "According to his official Kirti Chakra citation, he rescued 4 to 5 individuals from an adjacent smoke-filled fibreglass hut on the verge of catching fire and guided them to a safe location.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C03",
+          "text": "Seeing the Medical Investigation room engulfed, he went back inside his fibreglass shelter to retrieve the medical aid box, where high-velocity winds spread the flames and trapped him inside.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C04",
+          "text": "He was posthumously awarded the Kirti Chakra in the 2024 honours list and President Droupadi Murmu conferred the medal on his mother Manju Singh and widow Smriti Singh on 5 July 2024.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S05"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C05",
+          "text": "His widow Smriti Singh recalled that he had told her, 'I would die with a brass on my chest. I would not die an ordinary death like no one would know,' and noted they had been married for two months after an eight-year relationship.",
+          "status": "attributed",
+          "sourceIds": [
+            "S03",
+            "S04"
+          ],
+          "central": false,
+          "note": "Use attributed framing ('Unki patni Smriti ne baad mein bataya ki...') because this quote is her personal recollection reported after the investiture."
+        },
+        {
+          "claimId": "C06",
+          "text": "Sources differ slightly on rescue counts and site details: the official citation records '4 to 5 individuals' rescued from an adjacent fibreglass hut before he entered his shelter for the medical aid box, whereas The Indian Express mentions an 'ammunition dump' fire and 'a fellow army official', and Smriti Singh spoke of saving 'the other three families'.",
+          "status": "disputed",
+          "sourceIds": [
+            "S01",
+            "S03",
+            "S04"
+          ],
+          "central": false,
+          "note": "Present the official citation's count ('4 to 5 individuals') alongside the variation in press accounts."
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "S01",
+          "title": "Gallantry Awards (Chakra Series) Republic Day 2024 Citations — MS-20323K Captain Anshuman Singh, Kirti Chakra (Posthumous)",
+          "publisher": "Ministry of Defence / Press Information Bureau, Government of India",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jan/doc2024130304001.pdf",
+          "publishedDate": "2024-01",
+          "dateNote": "Official Republic Day 2024 Chakra Series citations PDF hosted in PIB's January 2024 document archive.",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "During the night of 19th July 2023, Chandan Dropping Zone witnessed a major fire incident... He rescued 4 to 5 individuals from the adjacent Fibre Glass Hut which was covered in smoke and was on the verge of catching fire... Then he saw that the Medical Investigation room was engulfed in fire. He went inside his Fibre Glass Hut to retrieve the medical aid box, however, he could not make his way out as the flames had spread and engulfed his shelter because of high velocity winds."
+        },
+        {
+          "sourceId": "S02",
+          "title": "Defence Investiture Ceremony (Phase-1): President confers 36 Gallantry awards",
+          "publisher": "Press Information Bureau, Government of India (Ministry of Defence)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2031073",
+          "publishedDate": "2024-07-05",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "President Smt Droupadi Murmu conferred 10 Kirti Chakras (seven posthumous)... during Defence Investiture Ceremony (Phase-1) at Rashtrapati Bhawan in New Delhi on July 05, 2024... MS-20323K CAPTAIN ANSHUMAN SINGH, THE ARMY MEDICAL CORPS, 26 TH BATTALION THE PUNJAB REGIMENT (POSTHUMOUS)."
+        },
+        {
+          "sourceId": "S03",
+          "title": "‘Won't die ordinary death’; wife of Kirti Chakra awardee Army officer recalls his words",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/india/wont-die-ordinary-death-wife-of-kirti-chakra-awardee-army-officer-recalls-his-words-637600/",
+          "publishedDate": "2024-07-07",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "“He was very much capable. He would tell me, ‘I would die with a brass on my chest. I would not die an ordinary death like no one would know’,” recalled Smriti... “He gave up his life and family so that the other three families could be saved,” the proud wife said."
+        },
+        {
+          "sourceId": "S04",
+          "title": "‘Spoke about next 50 years of life, home, kids’: Captain Anshuman Singh’s widow recalls last conversation",
+          "publisher": "The Indian Express",
+          "url": "https://indianexpress.com/article/trending/trending-in-india/captain-anshuman-singh-widow-smriti-singh-recalls-last-conversation-viral-video-9437869/",
+          "publishedDate": "2024-07-07",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "“Unfortunately, within two months of marriage, he got posted to Siachen. On July 18, we had a long conversation about how our life will be in the next 50 years... On 19th morning, I get up, I get a call that he is no more,” she said... Captain Singh rescued a fellow army official stuck inside a fibre-glass hut. According to reports, the fire spread to a medical investigation shelter and he lost his life while trying to retrieve life-saving medicines."
+        },
+        {
+          "sourceId": "S05",
+          "title": "Captain Anshuman Singh awarded Kirti Chakra posthumously; his widow recalls their last conversation",
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/captain-anshuman-singh-awarded-kirti-chakra-posthumously-his-widow-recalls-their-last-conversation/article68374741.ece",
+          "publishedDate": "2024-07-06",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "President Droupadi Murmu on July 5 conferred 10 Kirti Chakras... The award was received by his mother Manju Singh and his wife Smriti from President Droupadi Murmu."
+        }
+      ],
+      "confidence": "high",
+      "confidenceNote": "Confirmed by the official Republic Day 2024 Ministry of Defence citation PDF (S01), the investiture PIB release (S02) and three national dailies (S03–S05); Smriti Singh's quote is transparently flagged as her attributed recollection.",
+      "disagreements": "S01 (official citation) records '4 to 5 individuals' rescued from an adjacent fibreglass hut before he entered his own hut for the medical aid box, whereas S04 (The Indian Express) mentions an 'ammunition dump' fire and 'a fellow army official', and S03 (The Tribune) quotes Smriti Singh saying 'the other three families could be saved'.",
+      "visualPotential": "High-altitude snow camp, glowing amber light and distant smoke inside a mountain shelter (non-graphic), Army Medical Corps officer silhouette, and CC BY 4.0 portrait reveal.",
+      "reveal": {
+        "type": "person",
+        "subject": "Captain Anshuman Singh, Kirti Chakra (Posthumous), Army Medical Corps / 26 Punjab",
+        "imageAvailability": "licensed_photo",
+        "note": "Official photograph available on Wikimedia Commons: File:Capt Anshuman Singh Kirti Chakra Central Cadets Mess.jpg (CC BY 4.0, credit: AFMC Official)."
+      },
+      "risks": {
+        "legal": "Stick strictly to the official MoD citation and public investiture statements; avoid any commentary on subsequent private family legal or next-of-kin disputes reported later in 2024.",
+        "ethical": "Honour his medical sacrifice without sensationalising grief or intruding on surviving relatives' privacy.",
+        "safety": "Non-combat fire accident; depict smoke and amber glow cleanly without graphic burn injuries or bodies.",
+        "privacy": "Avoid naming private comrades rescued; refer only to Smriti Singh and Manju Singh as officially named at the public investiture.",
+        "copyright": "Attribute Wikimedia Commons File:Capt Anshuman Singh Kirti Chakra Central Cadets Mess.jpg under CC BY 4.0 (AFMC Official).",
+        "sensitivity": "Recent 2023 loss; maintain dignified, restrained documentary tone and exclude private family disputes."
+      },
+      "rankScores": {
+        "sourceQuality": 5,
+        "narrative": 5,
+        "audienceInterest": 5,
+        "feasibility": 5
+      }
+    },
+    {
+      "pitchId": "P2026-12-07-2",
+      "rank": 2,
+      "slot": "event",
+      "workingTitle": "Last Man on the Bridge: Captain Mahendra Nath Mulla",
+      "hook": "As his torpedoed warship began to sink off Diu in 1971, a naval captain gave away his own lifejacket to a young sailor and walked back up to the bridge.",
+      "storyType": "naval",
+      "mainSubject": {
+        "name": "Captain Mahendra Nath Mulla",
+        "kind": "person",
+        "living": false
+      },
+      "eventDate": {
+        "display": "9 December 1971",
+        "start": "1971-12-09",
+        "precision": "day"
+      },
+      "synopsis": "On the night of 9 December 1971, the Indian Navy anti-submarine frigate INS Khukri was struck by torpedoes off the coast of Diu during the 1971 war and began sinking rapidly in the dark Arabian Sea. With many young sailors afraid to jump from the deck into open water, Commanding Officer Captain Mahendra Nath Mulla calmly supervised the evacuation and kept panic from spreading. Refusing to save himself, he handed over his own life-saving gear to a young sailor and directed as many men as possible over the side, saving 67 crew members while 194 officers and sailors were lost. Once he had got as many of his company off the ship as he could, he walked back up to the bridge to see what more could be done and went down with his ship. He was posthumously awarded the Maha Vir Chakra, and in November 2023 his daughters presented his original medal to the Indian Naval Academy at Ezhimala.",
+      "whyInteresting": "A defining single-ship moment in Indian naval history centred on a captain giving away his own lifejacket to terrified young sailors rather than saving himself.",
+      "reelFit": "Fits existing maritime assets (coastal sea horizon, patrol ship silhouette, Indian Navy officer and sailor characters) and closes on a verified GODL-India / CC BY-SA 4.0 reveal.",
+      "claims": [
+        {
+          "claimId": "C01",
+          "text": "On the night of 9 December 1971 during the Indo-Pak War, INS Khukri was hit by torpedoes from an enemy submarine off the coast of Diu and sank.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S03",
+            "S05"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C02",
+          "text": "After ordering abandon ship, Captain Mahendra Nath Mulla calmly supervised rescue arrangements, directed as many men as possible to leave the sinking ship, and then returned to the bridge where he was last seen going down with the vessel.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S05"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C03",
+          "text": "Official PIB and Indian Navy records put the ship's losses at 18 officers and 176 sailors (194 personnel), while The Times of India cites 6 officers and 61 men surviving.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S03",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C04",
+          "text": "Captain Mahendra Nath Mulla was posthumously awarded the Maha Vir Chakra; in November 2023 his daughters Dr Ameeta Mulla Wattal and Anjali Kaul presented the original medal to the Indian Naval Academy at Ezhimala.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S05"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C05",
+          "text": "According to Major General (retd) Ian Cardozo's book cited by The Times of India, Captain Mulla gave his own last lifejacket to a young sailor and said, 'Go on, save yourselves, do not worry about me.'",
+          "status": "attributed",
+          "sourceIds": [
+            "S04"
+          ],
+          "central": false,
+          "note": "Attribute to survivor accounts recorded by Maj Gen Ian Cardozo as reported in The Times of India (S04)."
+        },
+        {
+          "claimId": "C06",
+          "text": "Casualty counts and naval tactical assessments vary across sources: PIB (S03) records 18 officers and 176 sailors (194 lost) whereas The Times of India (S04) prints 18 officers and 178 men (196 lost) alongside 67 survivors, and notes veteran debate over ship speed during sonar trials and INS Kirpan's withdrawal.",
+          "status": "disputed",
+          "sourceIds": [
+            "S03",
+            "S04"
+          ],
+          "central": false,
+          "note": "Use official PIB loss figure (194) and note the slight discrepancy in S04; avoid operational sonar/tactical debate beyond brief acknowledgement."
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "S01",
+          "title": "Institution of Captain Mahendra Nath Mulla, MVC Memorial Trophy at Navy Children School Delhi",
+          "publisher": "Indian Navy, Ministry of Defence",
+          "url": "https://indiannavy.gov.in/node/35689",
+          "publishedDate": "unknown",
+          "dateNote": "Official Indian Navy page carries no explicit publication header; records the 11 March 2023 ceremony and quotes the 1971 Maha Vir Chakra citation narrative.",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "During the 1971 Indo-Pak war, on the night of 09 December 1971, INS Khukri was hit by torpedoes fired by an enemy submarine and sank. Having decided to abandon ship, Captain Mulla without regard to his own personal safety supervised the arrangements for rescue of his ship's company in a very cool, calm and methodical manner. Having directed as many of his men as possible to leave the ship, Captain Mulla went back to the bridge to see what further rescue operations could be performed. In doing so, Captain Mulla was last seen going down with his ship."
+        },
+        {
+          "sourceId": "S02",
+          "title": "Handing over Maha Vir Chakra Gallantary award medal of Late Captain Mahendra Nath Mulla, MVC (Posthumous) to Indian Naval Academy",
+          "publisher": "Indian Navy, Ministry of Defence",
+          "url": "https://indiannavy.gov.in/node/37749",
+          "publishedDate": "unknown",
+          "dateNote": "Official Indian Navy page carries no explicit publication header; documents the November 2023 medal handover corroborated by The Hindu on 2023-11-11.",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "In a solemn ceremony at INA, Dr Ameeta Mulla Wattal and Mrs Anjali Kaul, daughters of late Captain Mahendra Nath Mulla, MVC (Posthumous) handed over the original Maha Vir Chakra medal... to the Indian Naval Academy at Ezhimala... For the conspicuous gallantry and dedication displayed, Captain Mahendra Nath Mulla was awarded Maha Vir Chakra Posthumously."
+        },
+        {
+          "sourceId": "S03",
+          "title": "The Navy Never Forgets its Fallen – A Unique Tribute Under the Deep Sea to INS Khukri",
+          "publisher": "Press Information Bureau, Government of India (Ministry of Defence)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898466",
+          "publishedDate": "2023-02-12",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "Named after the curved battle dagger of the indomitable Gorkhas, the Khukri sank on the night of 9th December 1971 with 18 officers and 176 sailors, including the Commanding Officer, Captain Mahendra Nath Mulla, who stayed courageously on the Bridge as the ship went down. The gallant Captain was later awarded the Mahavir Chakra posthumously."
+        },
+        {
+          "sourceId": "S04",
+          "title": "The tale of INS Khukri, and its brave Captain, Mahendra Nath Mulla",
+          "publisher": "The Times of India",
+          "author": "Rachel Chitra",
+          "url": "https://timesofindia.indiatimes.com/india/the-tale-of-ins-khukri-and-its-brave-captain-mahendra-nath-mulla/articleshow/65412495.cms",
+          "publishedDate": "2018-08-15",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "Six officers and 61 men survived that fateful night. 18 officers and 178 men died... Major General (retd) Ian Cardozo in his book, 'The Sinking of INS Khukri: Survivors’ Stories,' recounts how Mulla exhorted and ensured everyone left the ship. He gave away the last life jacket on board - his own - to a young sailor and said, \"Go on, save yourselves, do not worry about me.\""
+        },
+        {
+          "sourceId": "S05",
+          "title": "Indian Naval Academy receives original Maha Vir Chakra at solemn ceremony",
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/indian-naval-academy-receives-original-maha-vir-chakra-at-solemn-ceremony/article67521680.ece",
+          "publishedDate": "2023-11-11",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "In a poignant ceremony at the Indian Naval Academy (INA), Ezhimala, the daughters of late Captain Mahendra Nath Mulla, MVC (Posthumous), handed over the original Maha Vir Chakra to the INA... Despite deciding to abandon the ship, he returned to the bridge to oversee further rescue operations."
+        }
+      ],
+      "confidence": "high",
+      "confidenceNote": "Directly verified across three official Indian Navy and MoD PIB releases (S01–S03) and two national dailies (S04–S05); the exact 1972 Gazette of India notification date should be checked directly in the Gazette archive during Stage A.",
+      "disagreements": "PIB (S03) lists 18 officers and 176 sailors lost (194 total), whereas The Times of India (S04) cites 18 officers and 178 men lost (196 total) alongside 67 survivors. S04 also notes post-war veteran debate over whether sonar-equipment testing slowed INS Khukri and over INS Kirpan leaving the area before returning to rescue survivors.",
+      "visualPotential": "Night ocean warship silhouette, sailors entering lifeboats under searchlight glare, captain on the ship's bridge in naval uniform, and GODL-India / CC BY-SA 4.0 memorial reveal.",
+      "reveal": {
+        "type": "person",
+        "subject": "Captain Mahendra Nath Mulla, Maha Vir Chakra (Posthumous), CO INS Khukri",
+        "imageAvailability": "official_photo_with_terms",
+        "note": "Wikimedia Commons hosts the Government of India 2000 commemorative stamp portrait File:Mahendra Nath Mulla 2000 stamp of India.jpg (GODL-India), the official ship photo File:INS Khukri (F149).jpg (GODL-India), and the memorial bust File:Capt. Mahendra Nath Mulla.jpg (CC BY-SA 4.0); check Indian Navy archives in Stage D for an uncropped officer portrait photograph."
+      },
+      "risks": {
+        "legal": "Verify the 1972 Gazette of India notification date in Stage A; avoid quoting secondary books without checking first-hand citation.",
+        "ethical": "Honour all 194 Indian sailors and officers lost without triumphalism or animosity toward another nation.",
+        "safety": "Avoid submarine attack timelines, torpedo/sonar technical specifications, or tactical anti-submarine manoeuvres; keep focus on Captain Mulla's evacuation leadership and selflessness.",
+        "privacy": "Historical 1971 war figure; name surviving family daughters only in connection with their public 2023 INA ceremony.",
+        "copyright": "Use GODL-India attribution for Indian government stamp/ship images or CC BY-SA 4.0 attribution for the Navy Nagar bust photograph.",
+        "sensitivity": "Keep the wartime sinking non-graphic (no drowning or body imagery) and treat post-war tactical debates with balanced neutrality."
+      },
+      "rankScores": {
+        "sourceQuality": 5,
+        "narrative": 5,
+        "audienceInterest": 5,
+        "feasibility": 4
+      }
+    },
+    {
+      "pitchId": "P2026-12-07-3",
+      "rank": 3,
+      "slot": "lesser_known",
+      "workingTitle": "Three Horses Lost at Cambrai: Lance-Daffadar Gobind Singh",
+      "hook": "With his regiment cut off behind enemy lines in France in 1917, one Indian cavalryman rode across open fire three times, losing all three horses and finishing every trip on foot.",
+      "storyType": "other",
+      "mainSubject": {
+        "name": "Lance-Daffadar Gobind Singh",
+        "kind": "person",
+        "living": false
+      },
+      "eventDate": {
+        "display": "1 December 1917",
+        "start": "1917-12-01",
+        "precision": "day"
+      },
+      "synopsis": "During the Battle of Cambrai in France on 1 December 1917, the 2nd Lancers (Gardner's Horse) were surrounded and cut off from Brigade Headquarters across open ground swept by machine-gun fire. Twenty-nine-year-old Lance-Daffadar Gobind Singh Rathore, attached from the 28th Light Cavalry, volunteered to carry urgent dispatches between his trapped comrades and headquarters after another courier was killed. Twice he rode out across the exposed 1.5-mile gap and twice his horse was shot down beneath him, forcing him to crawl and sprint the rest of the way on foot. Ordered to rest because he had already done his share, he refused and insisted he knew the ground better than anyone else, riding a third time until a shell killed his third mount and he delivered the final message on foot. He survived the war and was awarded the Victoria Cross, announced in the London Gazette on 11 January 1918.",
+      "whyInteresting": "A rarely told First World War Indian cavalry story that mirrors the classic solo-messenger race against impossible odds, backed by the original 1918 London Gazette citation and a 1920 museum photograph.",
+      "reelFit": "Distinct historical WWI Western Front setting with strong visual rhythm across three escalating rides on horseback and on foot, closing on a public-domain portrait photograph.",
+      "claims": [
+        {
+          "claimId": "C01",
+          "text": "On 1 December 1917 during the Battle of Cambrai in France, Lance-Daffadar Gobind Singh (28th Light Cavalry, attached to 2nd Lancers / Gardner's Horse) carried messages three times between his surrounded regiment and Brigade Headquarters over open ground under heavy enemy fire.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C02",
+          "text": "On each of the three occasions he lost his horse to enemy fire and completed the journey on foot, delivering every message.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C03",
+          "text": "He was awarded the Victoria Cross for his 1 December 1917 action, officially published in Supplement 30471 of The London Gazette on 11 January 1918, and survived the war until 1942.",
+          "status": "confirmed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S04"
+          ],
+          "central": true
+        },
+        {
+          "claimId": "C04",
+          "text": "When told after his second trip that he had already taken enough risks, Gobind Singh insisted on making the third ride himself, saying that he knew the ground/route better than anyone else (and in Salute's account, that it was a privilege).",
+          "status": "attributed",
+          "sourceIds": [
+            "S04",
+            "S05"
+          ],
+          "central": false,
+          "note": "Use attributed framing ('Itihasik accounts ke mutabik unhone kaha...') because this spoken refusal is recorded in regimental/press histories rather than the terse 1918 Gazette text."
+        },
+        {
+          "claimId": "C05",
+          "text": "Sources differ on distance and how the third horse died: the 1918 London Gazette (S01), GOV.UK (S02) and National Army Museum (S03) record 1.5 miles and state 'on each occasion his horse was shot', whereas The Indian Express (S04) writes six miles and both S04 and S05 specify the third horse was struck directly by an artillery shell.",
+          "status": "disputed",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ],
+          "central": false,
+          "note": "Follow the 1918 London Gazette primary distance (1.5 miles) and note the six-mile discrepancy in S04."
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "S01",
+          "title": "Supplement to The London Gazette, No. 30471, Page 725 (Victoria Cross Citation: No. 2008 L/Dafadar Gobind Singh, Indian Cavalry)",
+          "publisher": "The London Gazette (His Majesty's Stationery Office)",
+          "url": "https://www.thegazette.co.uk/London/issue/30471/supplement/725/data.pdf",
+          "publishedDate": "1918-01-11",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "No. 2008 L/Dafadar Gobind Singh, Indian Cavalry. For most conspicuous bravery and devotion to duty in thrice volunteering to carry messages between the regiment and Brigade Headquarters, a distance of 1 1/2 miles over open ground which was under the observation and heavy fire of the enemy. He succeeded each time in delivering his message, although on each occasion his horse was shot and he was compelled to finish his journey on foot."
+        },
+        {
+          "sourceId": "S02",
+          "title": "WW1 Indian VC recipient Gobind Singh",
+          "publisher": "UK Foreign & Commonwealth Office (GOV.UK)",
+          "url": "https://www.gov.uk/government/case-studies/ww1-indian-vc-recipient-gobind-singh",
+          "publishedDate": "2016-06-20",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_official",
+          "fullyRead": true,
+          "excerpt": "Gobind Singh was born in Damoi Village, Rajasthan, India on 7 December 1887. He was a Lance-Daffadar (the equivalent of a corporal) in the 28th Light Calvalry attached to the 2nd Lancers (Gardner's Horse) during the First World War. Lance-Daffadar Gobind Singh was awarded the VIctoria Cross for his actions at the Battle of Cambrai on 1 December 1917."
+        },
+        {
+          "sourceId": "S03",
+          "title": "Jemadar Gobind Singh, VC, 28th Light Cavalry, 1920 (c) — Object Record NAM. 1986-04-87-7",
+          "publisher": "National Army Museum, London",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=1986-04-87-7",
+          "publishedDate": "unknown",
+          "dateNote": "Online museum collection record for a c. 1920 portrait photograph by Randolph Bezzant Holmes; page carries no publication date.",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "primary_record",
+          "fullyRead": true,
+          "excerpt": "Photograph by Randolph Bezzant Holmes (1888-1973), 1920 (c). Gobind Singh (1887-1942) was a lance-daffadar in the 28th Light Cavalry, attached to the 2nd Lancers (Gardner's Horse), when he won the Victoria Cross (VC) on 1 December 1917 near Peizieres in France... Copyright/Ownership National Army Museum, Out of Copyright."
+        },
+        {
+          "sourceId": "S04",
+          "title": "On the frontline, 100 years ago",
+          "publisher": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/india-others/on-the-frontline-100-years-ago/",
+          "publishedDate": "2014-08-17",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "reputable_news",
+          "fullyRead": true,
+          "excerpt": "On December 1, 1917, the 2nd Lancers (Gardner’s Horse) unit of the British Indian army was surrounded by enemy German forces in Epehy, France... An hour later, another message had to be sent to the HQ and Rathore volunteered again. His colleagues told him that he’d taken enough risks, but he said that he knew the route like no one else did."
+        },
+        {
+          "sourceId": "S05",
+          "title": "AN INDIAN ‘1917’…. A Story Completely True",
+          "publisher": "Salute",
+          "author": "Lt Gen Aditya Singh, PVSM, AVSM** (Retd)",
+          "url": "https://salute.co.in/an-indian-1917-a-story-completely-true/",
+          "publishedDate": "2023-05-18",
+          "accessedDate": "2026-12-07",
+          "sourceClass": "secondary_aggregator",
+          "fullyRead": true,
+          "excerpt": "Although exhausted and wounded, Gobind Singh came forward once again. He was told that he had already done his share of duty. This intrepid warrior, however, in keeping with cavalry tradition, insisted that it was a privilege and that he knew the ground better than anybody else."
+        }
+      ],
+      "confidence": "high",
+      "confidenceNote": "Anchored directly in the original 11 January 1918 London Gazette citation PDF (S01), UK FCO archive (S02), National Army Museum record (S03) and The Indian Express (S04); his spoken refusal is marked attributed.",
+      "disagreements": "S01, S02 and S03 state a 1.5-mile distance between the regiment and Brigade HQ at Peizieres and say his horse was shot on each trip, whereas S04 (The Indian Express) writes six miles from Epehy to Peizieres and specifies the third horse was killed by a direct shell hit; S04 also says he received a second VC nomination later (unverified by Gazette).",
+      "visualPotential": "Muddy WWI open countryside, lone cavalry rider silhouetted across three crossings, running on foot through smoke, closing on the c. 1920 public-domain portrait photograph.",
+      "reveal": {
+        "type": "person",
+        "subject": "Lance-Daffadar Gobind Singh, Victoria Cross (28th Light Cavalry / 2nd Lancers)",
+        "imageAvailability": "public_domain_photo",
+        "note": "Public-domain portrait available on Wikimedia Commons as File:Gobind Singh VC.png and at National Army Museum London (NAM. 1986-04-87-7, photograph c. 1920 by Randolph Bezzant Holmes, marked 'Out of Copyright')."
+      },
+      "risks": {
+        "legal": "Pre-1947 historical record; 1918 London Gazette and c. 1920 museum portrait are out of copyright / public domain.",
+        "ethical": "Present his pre-Independence service accurately as British Indian Army cavalry without erasing the colonial context or romanticising war.",
+        "safety": "Keep battlefield action wide and non-graphic (do not depict dying horses or graphic wounds up close).",
+        "privacy": "Historical figure deceased in 1942; only mention his grandson Col Rajinder Singh Rathore as publicly quoted in S04 if needed.",
+        "copyright": "Use the public-domain portrait File:Gobind Singh VC.png / NAM. 1986-04-87-7 with proper repository credit.",
+        "sensitivity": "Treat WWI Indian soldiers respectfully and avoid dehumanising language toward German forces."
+      },
+      "rankScores": {
+        "sourceQuality": 5,
+        "narrative": 5,
+        "audienceInterest": 4,
+        "feasibility": 4
+      }
+    }
+  ]
+}

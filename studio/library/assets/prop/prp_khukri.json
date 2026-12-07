@@ -1,0 +1,18 @@
+{
+  "kind": "asset",
+  "schemaVersion": "1.0",
+  "assetId": "prp_khukri",
+  "assetType": "prop",
+  "displayName": "Khukri on display stand (heritage prop)",
+  "version": 1,
+  "status": "approved",
+  "provenance": {
+    "origin": "original_code",
+    "licence": "Repository code (same licence as this repo)",
+    "createdAt": "2026-12-07",
+    "credit": "procedural 2D, hand-authored"
+  },
+  "tags": ["khukri", "kukri", "heritage", "display", "2d"],
+  "renderer": { "type": "proc-prop", "params": { "type": "khukri" } },
+  "accuracy": { "confidence": "illustrative", "notes": "Generic traditional curved blade silhouette resting on a stand with scabbard; non-graphic heritage display.", "reconstructionLabelRequired": false }
+}
